@@ -1,0 +1,92 @@
+---
+sidebar_position: 6
+title: Technical Exercise
+description: Multiple-choice practice questions for crawling, indexing, CWV, and technical SEO.
+---
+
+import McqQuiz from '@site/src/components/McqQuiz';
+
+# Technical SEO Exercise
+
+Practice crawl/index concepts, Core Web Vitals, and structured data basics.
+
+<McqQuiz
+  title="Technical SEO — MCQ practice"
+  questions={[
+    {
+      id: 'te1',
+      prompt: 'What is the correct high-level order of the search pipeline?',
+      options: [
+        'Rank → Crawl → Index',
+        'Crawl → Index → Rank',
+        'Index → Buy ads → Crawl',
+        'Design logo → Rank',
+      ],
+      answerIndex: 1,
+      explanation:
+        'Search engines discover/crawl pages, add eligible ones to the index, then rank for queries.',
+    },
+    {
+      id: 'te2',
+      prompt: 'What does a canonical tag help with?',
+      options: [
+        'Choosing the preferred URL when duplicates/similar versions exist',
+        'Making images blurry',
+        'Increasing font size',
+        'Sending email newsletters',
+      ],
+      answerIndex: 0,
+      explanation:
+        'Canonicals point search engines to the preferred version of similar/duplicate URLs.',
+    },
+    {
+      id: 'te3',
+      prompt: 'Which Core Web Vital measures loading of the main content?',
+      options: ['CLS', 'INP', 'LCP', 'XML'],
+      answerIndex: 2,
+      explanation:
+        'Largest Contentful Paint (LCP) measures loading performance; good is often ≤ 2.5s.',
+    },
+    {
+      id: 'te4',
+      prompt: 'What is the safest interpretation of robots.txt Disallow?',
+      options: [
+        'It encrypts the page',
+        'It asks crawlers not to crawl listed paths (not a perfect security control)',
+        'It guarantees noindex forever',
+        'It improves keyword density',
+      ],
+      answerIndex: 1,
+      explanation:
+        'robots.txt manages crawling. Use noindex (or auth) when you need stronger index control; do not treat robots.txt as security.',
+    },
+    {
+      id: 'te5',
+      prompt: 'Which format is commonly recommended for structured data in Google’s docs ecosystem?',
+      options: ['JSON-LD', 'Random binary blobs', 'Only PDF bookmarks', 'Flash embeds'],
+      answerIndex: 0,
+      explanation:
+        'JSON-LD is the commonly preferred way to provide Schema.org structured data.',
+    },
+    {
+      id: 'te6',
+      prompt: 'A money page is accidentally set to noindex. What should you do first?',
+      options: [
+        'Buy more backlinks only',
+        'Remove the noindex and allow indexing, then verify in Search Console',
+        'Add more H1 tags',
+        'Change the brand color',
+      ],
+      answerIndex: 1,
+      explanation:
+        'If a key page is noindexed, it cannot rank. Fix indexability first, then confirm with URL Inspection.',
+    },
+  ]}
+/>
+
+## Review next
+
+- [Technical Overview](./overview)
+- [Crawling & Indexing](./crawling-and-indexing)
+- [Speed & Core Web Vitals](./speed-and-cwv)
+- [Technical Checklist](./checklist)

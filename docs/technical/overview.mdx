@@ -1,0 +1,66 @@
+---
+sidebar_position: 1
+title: Technical Overview
+description: Technical SEO foundations — crawl, index, render, speed, and structure.
+---
+
+# Technical SEO Overview
+
+**Technical SEO** ensures search engines can discover, crawl, render, and index your pages efficiently—and that users get a fast, stable experience.
+
+## Why technical SEO matters
+
+If crawlers cannot reach a page, or it is blocked from indexing, **no amount of content or links will rank it**. Technical SEO removes those blockers and improves the experience signals Google associates with success in competitive SERPs.
+
+| Benefit | What you unlock |
+| --- | --- |
+| Discoverability | Important URLs enter the crawl graph |
+| Indexation control | The right pages rank; thin/duplicate ones stay out |
+| Performance | Better LCP/INP/CLS supports page experience |
+| Clarity for machines | Canonicals, status codes, and schema reduce confusion |
+| Scale | Large sites waste less crawl budget |
+| Trust/safety | HTTPS and stable UX support user confidence |
+
+Google recommends good **Core Web Vitals** (LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1) as part of overall page experience — helpful for users and aligned with ranking systems, though not a substitute for relevance. ([Google — Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals), [Page experience](https://developers.google.com/search/docs/appearance/page-experience))
+
+:::tip Related fundamentals
+Read [How Search Engines Work](/fundamentals/how-search-works) for crawl → index → rank, then return here for implementation.
+:::
+
+## The indexing pipeline
+
+```mermaid
+flowchart LR
+  A[Discover URL] --> B[Crawl]
+  B --> C[Render]
+  C --> D[Index]
+  D --> E[Rank]
+```
+
+If any early step fails, rankings never get a chance.
+
+## Pillars of technical SEO
+
+| Pillar | Goal | Common tools |
+| --- | --- | --- |
+| Crawlability | Bots can reach important URLs | robots.txt, XML sitemaps, internal links |
+| Indexability | Right pages enter the index | canonicals, noindex, status codes |
+| Performance | Fast LCP / good CWV | Lighthouse, CrUX, CDN |
+| Structure | Clear meaning for machines | Schema.org JSON-LD, clean HTML |
+| Security & mobile | HTTPS + usable on phones | SSL, responsive design |
+
+## Priority order for most sites
+
+1. Fix **blocking** issues (5xx, robots disallow of key pages, accidental noindex).
+2. Clean **duplicates** (canonicals, parameters, HTTP→HTTPS).
+3. Improve **sitemaps + internal links**.
+4. Raise **Core Web Vitals**.
+5. Add **structured data** where it helps rich results.
+
+## Next in this section
+
+- [Crawling & Indexing](./crawling-and-indexing)
+- [Site Speed & Core Web Vitals](./speed-and-cwv)
+- [Structured Data](./structured-data)
+- [Technical Checklist](./checklist)
+- [Technical Exercise (MCQs)](./exercise)

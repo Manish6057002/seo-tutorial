@@ -1,0 +1,172 @@
+.quiz {
+  margin: 2rem 0 1rem;
+  padding: 1.25rem 1.25rem 1.4rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 14px;
+  background: rgba(20, 122, 85, 0.05);
+}
+
+.header {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 1.1rem;
+}
+
+.headerIcon {
+  font-size: 1.45rem;
+  color: var(--ifm-color-primary);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.subtitle {
+  margin: 0.25rem 0 0;
+  opacity: 0.85;
+  font-size: 0.95rem;
+}
+
+.list {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color, var(--ifm-card-background-color));
+}
+
+.prompt {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  margin: 0 0 0.75rem;
+  font-weight: 600;
+  font-family: var(--ifm-heading-font-family);
+}
+
+.number {
+  flex: 0 0 1.5rem;
+  height: 1.5rem;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+
+.options {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.option {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  padding: 0.55rem 0.7rem;
+  border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+
+.option input {
+  margin-top: 0.2rem;
+}
+
+.option:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+.selected {
+  border-color: var(--ifm-color-primary);
+  background: rgba(20, 122, 85, 0.08);
+}
+
+.correct {
+  border-color: #1f9d63;
+  background: rgba(31, 157, 99, 0.12);
+}
+
+.incorrect {
+  border-color: #d64545;
+  background: rgba(214, 69, 69, 0.1);
+}
+
+.feedback {
+  display: flex;
+  gap: 0.45rem;
+  align-items: flex-start;
+  margin: 0.75rem 0 0;
+  font-size: 0.92rem;
+}
+
+.feedback svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  font-size: 1.05rem;
+}
+
+.good {
+  color: #1f9d63;
+}
+
+.bad {
+  color: #d64545;
+}
+
+[data-theme='dark'] .good {
+  color: #3dcf91;
+}
+
+[data-theme='dark'] .bad {
+  color: #ff8e8e;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.1rem;
+}
+
+.actions :global(.button) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.progressTrack {
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--ifm-color-emphasis-200);
+  margin: 0 0 1rem;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--ifm-color-primary);
+  transition: width 180ms ease;
+}
+
+.scoreBanner {
+  margin: 0 0 1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  font-family: var(--ifm-heading-font-family);
+  background: rgba(20, 122, 85, 0.12);
+  border: 1px solid rgba(20, 122, 85, 0.25);
+}

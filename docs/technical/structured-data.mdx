@@ -1,0 +1,107 @@
+---
+sidebar_position: 4
+title: Structured Data
+description: Add Schema.org JSON-LD for rich results — Article, FAQ, HowTo, Organization, and more.
+---
+
+# Structured Data (Schema)
+
+Structured data helps search engines understand entities and can unlock **rich results** (FAQ, stars, sitelinks search box eligibility, etc.—subject to Google guidelines).
+
+## Prefer JSON-LD
+
+```html
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "On-Page SEO Checklist",
+  "description": "A practical checklist for titles, content, and internal links.",
+  "author": {
+    "@type": "Person",
+    "name": "Alex Rivera"
+  },
+  "datePublished": "2026-01-15",
+  "dateModified": "2026-11-01",
+  "image": "https://example.com/img/on-page-seo-checklist.png",
+  "mainEntityOfPage": "https://example.com/on-page/checklist"
+}
+</script>
+```
+
+## Useful types for educational sites
+
+| Type | When to use |
+| --- | --- |
+| `Article` / `BlogPosting` | Guides and posts |
+| `FAQPage` | Real FAQ sections on the page |
+| `HowTo` | Step-by-step processes (eligibility varies) |
+| `Organization` | Brand entity on homepage |
+| `BreadcrumbList` | Reflect visible breadcrumbs |
+| `Course` | Structured learning paths |
+
+### FAQ example
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is on-page SEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On-page SEO is optimizing page content and HTML so search engines understand and rank the page for relevant queries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should a title tag be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aim for roughly 50–60 characters so the title displays cleanly in most search results."
+      }
+    }
+  ]
+}
+```
+
+### Breadcrumb example
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Docs",
+      "item": "https://example.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Technical SEO",
+      "item": "https://example.com/technical/overview"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Structured Data"
+    }
+  ]
+}
+```
+
+## Validation
+
+1. Test with [Google Rich Results Test](https://search.google.com/test/rich-results)
+2. Validate JSON-LD syntax
+3. Ensure visible page content matches the markup
+4. Monitor Search Console **Enhancements / Rich result** reports
+
+:::danger Spammy structured data
+Marking up content that users cannot see, or faking reviews/FAQs, can lead to manual actions. Keep schema honest.
+:::

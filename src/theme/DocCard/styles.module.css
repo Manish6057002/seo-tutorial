@@ -1,0 +1,7 @@
+.icon {
+  width: 1.15em;
+  height: 1.15em;
+  color: var(--ifm-color-primary);
+  vertical-align: -0.15em;
+  flex-shrink: 0;
+}

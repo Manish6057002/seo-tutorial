@@ -1,0 +1,62 @@
+---
+sidebar_position: 3
+title: Speed & Core Web Vitals
+description: Improve LCP, INP, and CLS with practical performance tactics.
+---
+
+# Site Speed & Core Web Vitals
+
+Page experience affects users and can influence rankings. Focus on **field data** (Chrome UX Report) when available.
+
+## The three Core Web Vitals
+
+| Metric | Measures | Good threshold |
+| --- | --- | --- |
+| **LCP** | Largest Contentful Paint | ≤ 2.5 seconds |
+| **INP** | Interaction to Next Paint | ≤ 200 milliseconds |
+| **CLS** | Cumulative Layout Shift | ≤ 0.1 |
+
+## Fast wins for LCP
+
+| Tactic | Example |
+| --- | --- |
+| Optimize hero image | Modern format, correct size, priority load |
+| Reduce server TTFB | CDN, caching, lean origin |
+| Critical CSS | Inline above-the-fold styles |
+| Avoid late-loading fonts | `font-display: swap`, preload key fonts |
+
+```html
+<link rel="preload" as="image" href="/img/hero.webp" fetchpriority="high" />
+<img src="/img/hero.webp" width="1600" height="900" alt="SEO tutorial hero" fetchpriority="high" />
+```
+
+## Reduce CLS
+
+- Always set **width** and **height** (or aspect-ratio) on images/embeds
+- Reserve space for ads and embeds
+- Avoid inserting DOM above existing content after load
+- Use stable font fallbacks
+
+## Improve INP
+
+- Break up long JavaScript tasks
+- Defer non-critical scripts
+- Prefer CSS for simple UI animations
+- Debounce expensive input handlers
+
+```html
+<script src="/analytics.js" defer></script>
+```
+
+## Measurement stack
+
+| Tool | Use for |
+| --- | --- |
+| PageSpeed Insights | Lab + field summary |
+| Chrome DevTools Performance | Deep debugging |
+| Search Console CWV report | Sitewide field issues |
+| Web Vitals JS / RUM | Real user monitoring |
+
+:::tip Lab vs field
+Lab scores help debugging. Rankings lean on **real-user (field)** experience. Fix what users actually feel on mid-tier mobiles.
+:::

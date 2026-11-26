@@ -1,0 +1,67 @@
+---
+sidebar_position: 4
+title: Images, Links & URLs
+description: Optimize media, internal linking, and URL structure for on-page SEO.
+---
+
+# Images, Links & URLs
+
+## Image SEO
+
+| Practice | Example |
+| --- | --- |
+| Descriptive filename | `on-page-seo-checklist.png` |
+| Alt text | `On-page SEO checklist with title and H1 examples` |
+| Compression | WebP/AVIF, sized correctly |
+| Dimensions | Width/height set to avoid CLS |
+| Lazy loading | `loading="lazy"` below the fold |
+
+```html
+<img
+  src="/img/on-page-seo-checklist.webp"
+  width="1200"
+  height="675"
+  alt="On-page SEO checklist showing title tag and heading examples"
+  loading="lazy"
+/>
+```
+
+:::caution Bad alt text
+`alt="image1"` or `alt="seo seo seo tips"` wastes an accessibility and ranking opportunity.
+:::
+
+## Internal linking
+
+Internal links distribute authority and help crawlers discover pages.
+
+### Patterns that work
+
+| Pattern | Example anchor |
+| --- | --- |
+| Hub → spoke | “See our [technical SEO crawl guide](/technical/crawling-and-indexing)” |
+| Spoke → hub | “Back to [On-Page SEO overview](/on-page/overview)” |
+| Related next step | “Next: [build backlinks](/off-page/backlinks)” |
+
+### Anchor text tips
+
+- Prefer descriptive anchors over “click here”.
+- Vary anchors; don't force exact-match everywhere.
+- Link from high-traffic pages to important money pages.
+
+## URL best practices
+
+| Do | Don't |
+| --- | --- |
+| `/on-page/titles-and-meta` | `/p?id=3381` |
+| Short, readable slugs | Keyword stuffing: `/seo-seo-tips-best` |
+| Hyphens between words | Underscores or spaces |
+| Stable URLs | Changing slugs without redirects |
+
+```text
+Good:  https://example.com/seo/technical-seo-audit
+Weak:  https://example.com/index.php?cat=3&post=991&ref=home
+```
+
+## External outbound links
+
+Linking to high-quality sources can help users and support trust. Use `rel="nofollow"` / `sponsored` / `ugc` when links are ads, affiliates, or user-generated.

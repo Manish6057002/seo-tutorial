@@ -1,0 +1,91 @@
+---
+sidebar_position: 2
+title: Crawling & Indexing
+description: Control crawl paths with robots.txt, sitemaps, canonicals, and status codes.
+---
+
+# Crawling & Indexing
+
+## robots.txt
+
+Controls *crawling* (not a perfect security tool; not the same as noindex).
+
+```text title="robots.txt"
+User-agent: *
+Allow: /
+
+# Block admin tooling from crawl waste
+Disallow: /admin/
+Disallow: /cart/
+
+Sitemap: https://example.com/sitemap.xml
+```
+
+:::warning Common mistake
+`Disallow: /` blocks your whole site from crawling. Double-check before deploy.
+:::
+
+## XML sitemap
+
+List **canonical, indexable, valuable** URLs only.
+
+```xml title="sitemap.xml"
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/on-page/overview</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/technical/overview</loc>
+    <lastmod>2026-11-01</lastmod>
+  </url>
+</urlset>
+```
+
+Submit the sitemap in Google Search Console and Bing Webmaster Tools.
+
+## Canonical tags
+
+Tell search engines which URL is the preferred version when duplicates exist.
+
+```html
+<link rel="canonical" href="https://example.com/seo/technical-seo-audit" />
+```
+
+Use canonicals for:
+
+- Parameterized URLs (`?utm_source=...`)
+- HTTP vs HTTPS / www vs non-www (prefer server redirects)
+- Syndicated or printer versions
+
+## Index controls
+
+| Method | Effect |
+| --- | --- |
+| `noindex` meta/header | Keep out of index (still crawlable unless blocked) |
+| `robots.txt` Disallow | Blocks crawl (may still index URL without content) |
+| `404` / `410` | Not found / gone |
+| `301` redirect | Permanent move; consolidate signals |
+
+```html
+<meta name="robots" content="noindex, follow" />
+```
+
+## Status code cheat sheet
+
+| Code | SEO meaning |
+| --- | --- |
+| 200 | OK — indexable if allowed |
+| 301 | Permanent redirect — pass most signals |
+| 302 | Temporary — use sparingly for SEO moves |
+| 404 | Missing — fix important broken links |
+| 410 | Intentionally removed |
+| 500–503 | Server errors — hurt crawl reliability |
+
+## Crawl budget tips (larger sites)
+
+- Reduce soft 404s and infinite parameter spaces
+- Paginate or prune thin archive pages
+- Keep sitemaps fresh and split if huge
+- Fix redirect chains / loops

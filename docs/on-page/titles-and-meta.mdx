@@ -1,0 +1,81 @@
+---
+sidebar_position: 2
+title: Titles & Meta Descriptions
+description: Write title tags and meta descriptions that rank and get clicks.
+---
+
+# Titles & Meta Descriptions
+
+Title tags and meta descriptions are the first thing users see in search results. Optimize them for **relevance** and **click appeal**.
+
+## Title tag formula
+
+```text
+Primary Keyword — Benefit or Differentiator | Brand
+```
+
+### Good vs weak examples
+
+| Type | Example | Why |
+| --- | --- | --- |
+| Strong | `On-Page SEO Checklist (2026) — Free Template` | Keyword front, year, promise |
+| Strong | `How to Fix Crawl Errors in Google Search Console` | Exact intent match |
+| Weak | `Welcome to Our Blog \| Home` | No keyword, no value |
+| Weak | `SEO SEO SEO Tips Best SEO Guide Ultimate SEO` | Keyword stuffing |
+
+### Practical rules
+
+- Keep titles roughly **50–60 characters** (≈ 580px) when possible.
+- Put the **primary keyword near the start**.
+- Make each title **unique** across the site.
+- Avoid ALL CAPS and clickbait that the page cannot deliver.
+
+```html
+<title>Technical SEO Audit Checklist — 25-Point Guide</title>
+```
+
+## Meta description formula
+
+```text
+[Who it's for] + [What they get] + [Proof or CTA]
+```
+
+```html
+<meta
+  name="description"
+  content="A practical 25-point technical SEO audit for marketers and developers. Includes crawl, index, speed, and schema checks you can run today."
+/>
+```
+
+### Meta tips
+
+| Do | Don't |
+| --- | --- |
+| Aim for ~140–160 characters | Stuff keywords unnaturally |
+| Include a clear benefit | Duplicate the title word-for-word |
+| Match page intent | Promise content the page lacks |
+| Use active verbs | Write identical metas site-wide |
+
+## SERP preview (mental model)
+
+```text
+Technical SEO Audit Checklist — 25-Point Guide
+https://example.com › docs › technical › audit
+A practical 25-point technical SEO audit for marketers and
+developers. Includes crawl, index, speed, and schema checks...
+```
+
+:::tip Try it live
+Use the interactive [SEO Preview Lab](/seo-preview) to edit title + description and see a live Google-style snippet.
+:::
+
+## Open Graph & Twitter (bonus CTR)
+
+Social shares also need titles/descriptions:
+
+```html
+<meta property="og:title" content="Technical SEO Audit Checklist" />
+<meta property="og:description" content="25 checks for crawl, index, speed, and schema." />
+<meta property="og:image" content="https://example.com/og/technical-seo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+```

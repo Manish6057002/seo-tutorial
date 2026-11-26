@@ -1,0 +1,79 @@
+---
+sidebar_position: 2
+title: Backlinks Explained
+description: Types of backlinks, how to evaluate them, and how to earn them ethically.
+---
+
+# Backlinks Explained
+
+A **backlink** is a hyperlink from another website to yours. Not all links are equal.
+
+## Link attributes
+
+| Attribute | Meaning | Typical use |
+| --- | --- | --- |
+| Follow (default) | Passes ranking value | Editorial citations |
+| `rel="nofollow"` | Hint: don't use for ranking | Untrusted / user content |
+| `rel="sponsored"` | Paid/affiliate relationship | Ads, sponsorships |
+| `rel="ugc"` | User-generated content | Comments, forums |
+
+```html
+<!-- Editorial citation (often follow) -->
+<a href="https://yoursite.com/seo-guide">SEO guide</a>
+
+<!-- Affiliate disclosure -->
+<a href="https://yoursite.com/tool" rel="sponsored">Try this tool</a>
+```
+
+## How to evaluate a link opportunity
+
+Ask:
+
+1. Is the site **relevant** to your niche?
+2. Does it have real **traffic / audience**?
+3. Is the content **editorial** (not a dump directory)?
+4. Would you be proud to show the link to a client?
+5. Is the anchor text **natural** in context?
+
+### Useful metrics (directional, not gospel)
+
+| Metric | What it approximates |
+| --- | --- |
+| Referring domains | Breadth of link profile |
+| Domain authority scores | Relative strength (tool-specific) |
+| Traffic estimates | Whether the linker is alive |
+| Anchor text distribution | Natural vs over-optimized |
+
+## Ways to earn links
+
+| Method | Example asset |
+| --- | --- |
+| Original research | Industry survey with unique stats |
+| Ultimate guide | Comprehensive tutorial others cite |
+| Free tools / calculators | Linkable utility |
+| Templates / checklists | Downloadable resources |
+| Expert commentary | Quotes for journalist roundups |
+| Broken link replacement | Offer your page as a better resource |
+
+### Example: data-driven link magnet
+
+```text
+Title: "State of SEO Budgets 2026 — Survey of 500 Marketers"
+Hook: Publish charts + methodology + shareable images
+Pitch: Email reporters covering marketing / SaaS with exclusive insight
+Result: News sites cite your study and link to the full report
+```
+
+## Anchor text mix (healthy profile)
+
+| Type | Example | Share (rough) |
+| --- | --- | --- |
+| Branded | `Acme SEO` | High |
+| Naked URL | `https://acme.com` | Medium |
+| Generic | `this guide`, `read more` | Medium |
+| Partial match | `SEO audit tips` | Some |
+| Exact match | `technical seo audit` | Low / careful |
+
+:::tip Monitor toxic links
+In Google Search Console, review links periodically. Use the Disavow tool only for clear spam you cannot remove, and with caution.
+:::

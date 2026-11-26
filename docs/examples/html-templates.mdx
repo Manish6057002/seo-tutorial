@@ -1,0 +1,69 @@
+---
+sidebar_position: 2
+title: HTML SEO Templates
+description: Copy-paste HTML templates for title, meta, canonical, Open Graph, and JSON-LD.
+---
+
+# HTML SEO Templates
+
+## Basic head template
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>PRIMARY KEYWORD — Benefit | Brand</title>
+    <meta name="description" content="Audience + benefit + CTA in ~150 characters." />
+    <link rel="canonical" href="https://example.com/canonical-path" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="PRIMARY KEYWORD — Benefit" />
+    <meta property="og:description" content="Audience + benefit + CTA." />
+    <meta property="og:url" content="https://example.com/canonical-path" />
+    <meta property="og:image" content="https://example.com/og/share.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PRIMARY KEYWORD — Benefit" />
+    <meta name="twitter:description" content="Audience + benefit + CTA." />
+    <meta name="twitter:image" content="https://example.com/og/share.png" />
+  </head>
+  <body>
+    <header>...</header>
+    <main>
+      <h1>PRIMARY KEYWORD page headline</h1>
+      <!-- content -->
+    </main>
+  </body>
+</html>
+```
+
+## Organization JSON-LD
+
+```html
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SEO Tutorial",
+  "url": "https://example.com",
+  "logo": "https://example.com/img/logo.png",
+  "sameAs": [
+    "https://x.com/yourbrand",
+    "https://www.linkedin.com/company/yourbrand"
+  ]
+}
+</script>
+```
+
+## robots.txt starter
+
+```text
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/private/
+Sitemap: https://example.com/sitemap.xml
+```

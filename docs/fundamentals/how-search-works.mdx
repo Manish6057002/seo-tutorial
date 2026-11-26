@@ -1,0 +1,108 @@
+---
+sidebar_position: 3
+title: How Search Engines Work
+description: Crawl, index, rank — Google systems, helpful content, E-E-A-T, and page experience explained.
+---
+
+# How Search Engines Work
+
+Understanding the pipeline helps you debug SEO problems instead of guessing.
+
+## The three stages
+
+```mermaid
+flowchart LR
+  A[1. Crawl] --> B[2. Index]
+  B --> C[3. Rank]
+  C --> D[Results shown to user]
+```
+
+| Stage | What happens | If it fails |
+| --- | --- | --- |
+| **Crawl** | Bots discover URLs via links, sitemaps, feeds | Page never seen |
+| **Index** | Content is stored/understood if allowed | Page not eligible to rank |
+| **Rank** | Systems score relevance + usefulness for a query | Wrong page ranks — or none |
+
+Google describes ranking systems that evaluate **hundreds of billions** of pages with many signals — mostly **page-level**, with some **site-wide** context. Good site signals do not make every URL rank; bad site signals do not doom every URL. ([Google — Ranking systems guide](https://developers.google.com/search/docs/appearance/ranking-systems-guide))
+
+## What Google optimizes for
+
+Google’s ranking principles emphasize **helpfulness and relevance for people**, treating result types (web links, images, AI experiences, etc.) by usefulness to the query — not by favoring a particular site’s interests. ([Google — Principles for ranking results](https://developers.google.com/search/docs/ranking/principles-for-ranking-results))
+
+Practically, for each query the engine asks:
+
+1. What does this person want? *(intent)*  
+2. Which pages best satisfy that? *(relevance + quality)*  
+3. Which of those are trustworthy and usable? *(E-E-A-T + experience)*  
+
+## Helpful, people-first content
+
+Google’s guidance for creators: make content for people first, not for search engines first. After finding relevant results, systems try to prioritize **helpful** ones. ([Google — Creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content))
+
+Self-check questions Google encourages (paraphrased):
+
+- Does this content provide original information, reporting, or analysis?
+- Does it thoroughly cover the topic for someone searching it?
+- Would you trust this if it concerned money, health, or safety?
+- Does it show first-hand experience where that matters?
+- Is it free of obvious errors and thin fluff?
+
+## E-E-A-T (Experience, Expertise, Authoritativeness, Trust)
+
+| Letter | Meaning | Practical signals |
+| --- | --- | --- |
+| **Experience** | First-hand use / lived knowledge | Case studies, photos, original tests |
+| **Expertise** | Skill / knowledge depth | Credentials, accurate detail |
+| **Authoritativeness** | Recognized source | Brand mentions, citations, reputation |
+| **Trust** | Accuracy, honesty, safety | Sources, HTTPS, transparent policies |
+
+Google notes **trust is most important**. E-E-A-T is not a single “score,” but a way to think about quality signals — especially for **YMYL** topics (Your Money or Your Life: health, finance, safety, civic info). ([Google — Helpful content / E-E-A-T](https://developers.google.com/search/docs/fundamentals/creating-helpful-content))
+
+Quality raters evaluate results using public guidelines; they do **not** directly set rankings, but help Google evaluate whether systems are working. ([Same Google doc](https://developers.google.com/search/docs/fundamentals/creating-helpful-content))
+
+## Page experience & Core Web Vitals
+
+When many pages are relevant, **page experience** can help success. Core Web Vitals are part of that:
+
+| Metric | Measures | Good threshold |
+| --- | --- | --- |
+| **LCP** | Loading | ≤ **2.5s** |
+| **INP** | Interactivity | ≤ **200ms** |
+| **CLS** | Visual stability | ≤ **0.1** |
+
+Google is clear: great CWV scores alone do **not** guarantee top rankings. Relevance still comes first. ([Google — Core Web Vitals](https://developers.google.com/search/docs/appearance/core-web-vitals), [Page experience](https://developers.google.com/search/docs/appearance/page-experience))
+
+## How this maps to your three SEO pillars
+
+| Engine need | Your work |
+| --- | --- |
+| Find the URL | Technical crawl paths + sitemaps |
+| Understand the topic | On-page structure + clear content |
+| Trust the source | Off-page reputation + E-E-A-T |
+| Prefer usable pages | Speed, mobile, stable layout |
+| Match the query | Intent-focused pages (not generic fluff) |
+
+## SERP features you may compete for
+
+Modern results can include:
+
+- Classic organic links  
+- Ads  
+- Featured snippets  
+- People Also Ask  
+- Local pack / Maps  
+- Images / videos  
+- Shopping modules  
+- AI Overviews / AI Mode citations  
+
+SEO strategy should define **which surfaces matter** for your business — not only “rank #1 blue link.”
+
+## Practical debugging order
+
+1. Is the URL **indexed**? (Search Console URL Inspection)  
+2. Does it match **intent** better than competitors?  
+3. Is it **technically healthy** (canonical, status, mobile, speed)?  
+4. Does it have enough **authority** for the competition level?  
+5. Is the **snippet** earning clicks (title/meta CTR)?  
+
+Next, dive into **[On-Page SEO](/on-page/overview)** — the fastest place most sites can improve relevance.

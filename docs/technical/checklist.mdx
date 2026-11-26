@@ -1,0 +1,60 @@
+---
+sidebar_position: 5
+title: Technical Checklist
+description: A 25-point technical SEO audit checklist for crawl, index, speed, and schema.
+---
+
+# Technical SEO Checklist (25 points)
+
+## Crawl & discovery
+
+1. [ ] HTTPS everywhere; HTTP → HTTPS 301
+2. [ ] Preferred host (www / non-www) redirects consistently
+3. [ ] `robots.txt` does not block important sections
+4. [ ] XML sitemap submitted and only lists canonical URLs
+5. [ ] Important pages reachable via internal links (no orphans)
+6. [ ] No redirect chains/loops on key URLs
+
+## Indexation
+
+7. [ ] No accidental `noindex` on money pages
+8. [ ] Canonicals point to preferred versions
+9. [ ] Soft 404s cleaned up
+10. [ ] Parameterized duplicates consolidated
+11. [ ] Pagination / faceted navigation handled intentionally
+12. [ ] Search Console coverage/indexing issues reviewed
+
+## Performance & UX
+
+13. [ ] LCP ≤ 2.5s on key templates (field data)
+14. [ ] CLS ≤ 0.1 (images/ads reserved)
+15. [ ] INP ≤ 200ms (JS not blocking interactions)
+16. [ ] Mobile-friendly layout
+17. [ ] Compress images; modern formats where possible
+
+## Structure & safety
+
+18. [ ] Valid HTML; one H1 per primary page template
+19. [ ] Structured data valid + eligible where used
+20. [ ] Breadcrumbs consistent with UI
+21. [ ] 404 page helpful; important broken links fixed
+22. [ ] Security headers / mixed content checked
+
+## Ops
+
+23. [ ] Analytics + Search Console verified
+24. [ ] Staging blocked from indexing
+25. [ ] Change log for SEO-impacting deploys
+
+## Severity triage
+
+| Severity | Examples | Action |
+| --- | --- | --- |
+| P0 | Sitewide noindex, robots block, HTTPS broken | Fix immediately |
+| P1 | Key landing pages 404 / not indexed | Fix this sprint |
+| P2 | CWV fails on secondary templates | Plan improvements |
+| P3 | Missing optional schema | Backlog |
+
+## Practice
+
+Test yourself with the [Technical Exercise (MCQs)](./exercise).
