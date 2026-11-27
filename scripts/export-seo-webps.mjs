@@ -1,4 +1,4 @@
-﻿import fs from "node:fs/promises";
+import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -25,8 +25,8 @@ const files = [
 await fs.mkdir(outDir, { recursive: true });
 for (const file of files) {
   const input = path.join(root, file);
-  const output = path.join(outDir, file.replace(/\.svg$/i, ".jpg"));
+  const output = path.join(outDir, file.replace(/\.svg$/i, ".webp"));
   const svg = await fs.readFile(input);
-  await sharp(svg, { density: 160 }).jpeg({ quality: 92, mozjpeg: true }).toFile(output);
+  await sharp(svg, { density: 160 }).webp({ quality: 90 }).toFile(output);
   console.log(`Wrote ${output}`);
 }
