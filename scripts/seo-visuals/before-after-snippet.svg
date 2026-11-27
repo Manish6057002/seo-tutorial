@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(60 120)">
+    <text x="280" y="0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#b0b0b0">Before</text>
+    <rect y="30" width="560" height="480" rx="24" fill="#242526" stroke="#5a5a5c" stroke-width="3"/>
+    <text x="40" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#8ab4f8">Blog | Tips</text>
+    <text x="40" y="165" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5a5a5c">example.com › blog</text>
+    <text x="40" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Welcome to our blog. Read</text>
+    <text x="40" y="262" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">SEO tips and more.</text>
+    <text x="40" y="360" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#5a5a5c">Vague title · Weak meta · Thin H1</text>
+  </g>
+  <path d="M650 360H730" stroke="#3dcf91" stroke-width="8" stroke-linecap="round"/>
+  <path d="M700 340L740 360L700 380" fill="none" stroke="#3dcf91" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(760 120)">
+    <text x="230" y="0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#3dcf91">After</text>
+    <rect y="30" width="460" height="480" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="30" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#8ab4f8">How to Write Meta</text>
+    <text x="30" y="132" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#8ab4f8">Descriptions That Get Clicks</text>
+    <text x="30" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#3dcf91">example.com › blog › meta-descriptions</text>
+    <text x="30" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">Learn a simple formula, see</text>
+    <text x="30" y="278" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">before/after examples, and</text>
+    <text x="30" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">copy a checklist for every page.</text>
+    <text x="30" y="400" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#3dcf91">Keyword · Intent · Benefit CTA</text>
+  </g>
+</svg>

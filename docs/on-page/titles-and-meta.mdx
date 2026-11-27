@@ -4,9 +4,17 @@ title: Titles & Meta Descriptions
 description: Write title tags and meta descriptions that rank and get clicks.
 ---
 
+import VisualFigure from '@site/src/components/VisualFigure';
+
 # Titles & Meta Descriptions
 
 Title tags and meta descriptions are the first thing users see in search results. Optimize them for **relevance** and **click appeal**.
+
+<VisualFigure
+  src="/img/seo/serp-anatomy.jpg"
+  alt="Search result anatomy with title, URL, and meta description labeled"
+  caption="Users scan title first, then URL and description. Make each part earn the click."
+/>
 
 ## Title tag formula
 
@@ -58,6 +66,12 @@ Primary Keyword — Benefit or Differentiator | Brand
 
 ## SERP preview (mental model)
 
+<VisualFigure
+  src="/img/seo/serp-preview.jpg"
+  alt="Labeled Google-style SERP snippet preview with URL, title, and description"
+  caption="SERP preview: URL → Title → Description. This is what earns the click in search."
+/>
+
 ```text
 Technical SEO Audit Checklist — 25-Point Guide
 https://example.com › docs › technical › audit
@@ -66,16 +80,34 @@ developers. Includes crawl, index, speed, and schema checks...
 ```
 
 :::tip Try it live
-Use the interactive [SEO Preview Lab](/seo-preview) to edit title + description and see a live Google-style snippet.
+Use the interactive [SEO Preview Lab](/seo-preview) to edit title + description and see live SERP and social previews.
 :::
 
 ## Open Graph & Twitter (bonus CTR)
 
-Social shares also need titles/descriptions:
+Social shares need their own title, description, and image. Those tags control how your link looks on Facebook, LinkedIn, Slack, X/Twitter, and more.
+
+<VisualFigure
+  src="/img/seo/og-twitter-preview.jpg"
+  alt="Open Graph card and Twitter large image card with labeled fields"
+  caption="OG/Twitter preview: og:image, domain, og:title, og:description — plus twitter:card=summary_large_image."
+/>
 
 ```html
 <meta property="og:title" content="Technical SEO Audit Checklist" />
 <meta property="og:description" content="25 checks for crawl, index, speed, and schema." />
 <meta property="og:image" content="https://example.com/og/technical-seo.png" />
+<meta property="og:url" content="https://example.com/docs/technical/checklist" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Technical SEO Audit Checklist" />
+<meta name="twitter:description" content="25 checks for crawl, index, speed, and schema." />
+<meta name="twitter:image" content="https://example.com/og/technical-seo.png" />
 ```
+
+| Tag | Controls |
+| --- | --- |
+| `og:title` / `twitter:title` | Headline on the social card |
+| `og:description` / `twitter:description` | Supporting text under the title |
+| `og:image` / `twitter:image` | Large preview image |
+| `og:url` | Canonical URL / domain shown |
+| `twitter:card` | Card style (`summary_large_image` is common) |

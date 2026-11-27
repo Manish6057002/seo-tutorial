@@ -10,6 +10,7 @@ import {
   HiOutlineExclamationTriangle,
   HiOutlineLink,
   HiOutlineMagnifyingGlass,
+  HiOutlineShare,
   HiOutlineXCircle,
 } from 'react-icons/hi2';
 import styles from './seo-preview.module.css';
@@ -82,6 +83,12 @@ export default function SeoPreviewPage(): ReactNode {
     160,
   );
   const displayUrl = url.trim() || 'https://example.com/page';
+  const displayHost = displayUrl.replace(/^https?:\/\//, '').split('/')[0] || 'example.com';
+  const socialTitle = truncate(title.trim() || 'Untitled page', 70);
+  const socialDescription = truncate(
+    description.trim() || 'Add a description for social previews.',
+    120,
+  );
 
   const onTitle = (event: ChangeEvent<HTMLInputElement>) => setTitle(event.target.value);
   const onUrl = (event: ChangeEvent<HTMLInputElement>) => setUrl(event.target.value);
@@ -97,7 +104,7 @@ export default function SeoPreviewPage(): ReactNode {
   return (
     <Layout
       title="SEO Preview Lab"
-      description="Interactive Google-style SERP preview for title tags and meta descriptions.">
+      description="Interactive SERP and Open Graph / Twitter card previews for titles and meta descriptions.">
       <main className={styles.page}>
         <div className="container">
           <header className={styles.header}>
@@ -106,7 +113,7 @@ export default function SeoPreviewPage(): ReactNode {
               SEO Preview Lab
             </Heading>
             <p className={styles.lead}>
-              Edit a title, URL, and meta description to preview how a search snippet may look.
+              Edit a title, URL, and description to preview the search snippet and social cards.
               Pair this with the{' '}
               <Link to="/on-page/titles-and-meta">Titles &amp; Meta</Link> lesson.
             </p>
@@ -172,35 +179,67 @@ export default function SeoPreviewPage(): ReactNode {
               </div>
             </section>
 
-            <section className={styles.panel} aria-label="SERP preview">
-              <p className={styles.previewLabel}>
-                <HiOutlineMagnifyingGlass aria-hidden /> Search result preview
-              </p>
-              <article className={styles.serp}>
-                <p className={styles.serpUrl}>{displayUrl.replace(/^https?:\/\//, '')}</p>
-                <h2 className={styles.serpTitle}>{displayTitle}</h2>
-                <p className={styles.serpDescription}>{displayDescription}</p>
-              </article>
+            <div className={styles.previewStack}>
+              <section className={styles.panel} aria-label="SERP preview">
+                <p className={styles.previewLabel}>
+                  <HiOutlineMagnifyingGlass aria-hidden /> SERP preview
+                </p>
+                <article className={styles.serp}>
+                  <p className={styles.serpUrl}>{displayUrl.replace(/^https?:\/\//, '')}</p>
+                  <h2 className={styles.serpTitle}>{displayTitle}</h2>
+                  <p className={styles.serpDescription}>{displayDescription}</p>
+                </article>
+              </section>
 
-              <div className={styles.metrics}>
-                <div>
-                  <span>Title length</span>
-                  <strong>{title.trim().length}</strong>
-                </div>
-                <div>
-                  <span>Description length</span>
-                  <strong>{description.trim().length}</strong>
-                </div>
-                <div>
-                  <span>Primary advice</span>
-                  <strong>
-                    {titleScore.tone === 'good' && descriptionScore.tone === 'good'
-                      ? 'Ready to test CTR'
-                      : 'Refine before publish'}
-                  </strong>
+              <section className={styles.panel} aria-label="Open Graph preview">
+                <p className={styles.previewLabel}>
+                  <HiOutlineShare aria-hidden /> Open Graph preview
+                </p>
+                <article className={styles.ogCard}>
+                  <div className={styles.ogImage}>og:image</div>
+                  <div className={styles.ogBody}>
+                    <p className={styles.ogDomain}>{displayHost.toUpperCase()}</p>
+                    <h2 className={styles.ogTitle}>{socialTitle}</h2>
+                    <p className={styles.ogDescription}>{socialDescription}</p>
+                  </div>
+                </article>
+              </section>
+
+              <section className={styles.panel} aria-label="Twitter card preview">
+                <p className={styles.previewLabel}>
+                  <HiOutlineShare aria-hidden /> Twitter card preview
+                </p>
+                <article className={styles.twitterCard}>
+                  <div className={styles.twitterImage}>summary_large_image</div>
+                  <div className={styles.twitterBody}>
+                    <h2 className={styles.twitterTitle}>{socialTitle}</h2>
+                    <p className={styles.twitterDescription}>{socialDescription}</p>
+                    <p className={styles.twitterDomain}>{displayHost}</p>
+                  </div>
+                </article>
+              </section>
+
+              <div className={`${styles.panel} ${styles.metricsPanel}`}>
+                <div className={styles.metrics}>
+                  <div>
+                    <span>Title length</span>
+                    <strong>{title.trim().length}</strong>
+                  </div>
+                  <div>
+                    <span>Description length</span>
+                    <strong>{description.trim().length}</strong>
+                  </div>
+                  <div>
+                    <span>Primary advice</span>
+                    <strong>
+                      {titleScore.tone === 'good' && descriptionScore.tone === 'good'
+                        ? 'Ready to test CTR'
+                        : 'Refine before publish'}
+                    </strong>
+                  </div>
                 </div>
               </div>
-            </section>
+            </div>
           </div>
         </div>
       </main>

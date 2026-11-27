@@ -1,0 +1,30 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(70 160)">
+    <rect width="360" height="400" rx="28" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="180" cy="100" r="46" fill="rgba(61,207,145,0.12)"/>
+    <circle cx="180" cy="100" r="28" fill="none" stroke="#3dcf91" stroke-width="5"/>
+    <path d="M180 100V80" stroke="#3dcf91" stroke-width="5" stroke-linecap="round"/>
+    <text x="180" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">LCP</text>
+    <text x="180" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b0b0b0">Loading</text>
+    <text x="180" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#3dcf91">≤ 2.5s</text>
+  </g>
+  <g transform="translate(460 160)">
+    <rect width="360" height="400" rx="28" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="180" cy="100" r="46" fill="rgba(61,207,145,0.12)"/>
+    <rect x="156" y="78" width="48" height="48" rx="10" fill="none" stroke="#3dcf91" stroke-width="5"/>
+    <path d="M190 110l18 18" stroke="#3dcf91" stroke-width="5" stroke-linecap="round"/>
+    <text x="180" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">INP</text>
+    <text x="180" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b0b0b0">Interactivity</text>
+    <text x="180" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#3dcf91">≤ 200ms</text>
+  </g>
+  <g transform="translate(850 160)">
+    <rect width="360" height="400" rx="28" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="180" cy="100" r="46" fill="rgba(61,207,145,0.12)"/>
+    <rect x="150" y="78" width="40" height="30" rx="6" fill="none" stroke="#3dcf91" stroke-width="4"/>
+    <rect x="170" y="92" width="40" height="30" rx="6" fill="none" stroke="#3dcf91" stroke-width="4"/>
+    <text x="180" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">CLS</text>
+    <text x="180" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b0b0b0">Visual stability</text>
+    <text x="180" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#3dcf91">≤ 0.1</text>
+  </g>
+</svg>

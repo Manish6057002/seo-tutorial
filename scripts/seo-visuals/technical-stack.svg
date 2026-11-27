@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(80 110)">
+    <rect width="1120" height="90" rx="18" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="560" y="55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Discoverability — sitemaps · internal links · clean URLs</text>
+  </g>
+  <g transform="translate(80 230)">
+    <rect width="1120" height="90" rx="18" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="560" y="55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Crawl &amp; index control — robots · canonical · noindex</text>
+  </g>
+  <g transform="translate(80 350)">
+    <rect width="1120" height="90" rx="18" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="560" y="55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Render readiness — JS hydration · status codes · HTTPS</text>
+  </g>
+  <g transform="translate(80 470)">
+    <rect width="1120" height="90" rx="18" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="560" y="55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Page experience — LCP · INP · CLS · mobile usability</text>
+  </g>
+  <g transform="translate(80 590)">
+    <rect width="1120" height="90" rx="18" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="560" y="55" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Machine clarity — schema · hreflang · structured data</text>
+  </g>
+</svg>

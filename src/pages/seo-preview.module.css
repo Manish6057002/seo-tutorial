@@ -162,6 +162,75 @@
   color: #bdc1c6;
 }
 
+.previewStack {
+  display: grid;
+  gap: 1rem;
+}
+
+.ogCard,
+.twitterCard {
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-color);
+}
+
+.ogImage,
+.twitterImage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 140px;
+  background:
+    linear-gradient(135deg, rgba(61, 207, 145, 0.18), rgba(20, 122, 85, 0.08));
+  color: var(--ifm-color-primary);
+  font-family: var(--seo-sidebar-font-family);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.ogBody,
+.twitterBody {
+  padding: 0.85rem 0.95rem 1rem;
+}
+
+.ogDomain,
+.twitterDomain {
+  margin: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.ogTitle,
+.twitterTitle {
+  margin: 0.35rem 0 0.4rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+  font-family: var(--ifm-heading-font-family);
+}
+
+.ogDescription,
+.twitterDescription {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+
+.twitterDomain {
+  margin-top: 0.55rem;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.metricsPanel .metrics {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
 .metrics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

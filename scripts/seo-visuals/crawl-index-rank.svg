@@ -1,0 +1,31 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(90 180)">
+    <rect width="300" height="340" rx="28" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="150" cy="90" r="42" fill="#3dcf91"/>
+    <text x="150" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1b1b1d">1</text>
+    <text x="150" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Crawl</text>
+    <text x="150" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#b0b0b0">Find and fetch</text>
+    <text x="150" y="277" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#b0b0b0">important URLs</text>
+  </g>
+  <path d="M420 350H470" stroke="#3dcf91" stroke-width="8" stroke-linecap="round"/>
+  <path d="M450 330L480 350L450 370" fill="none" stroke="#3dcf91" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(490 180)">
+    <rect width="300" height="340" rx="28" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="150" cy="90" r="42" fill="#3dcf91"/>
+    <text x="150" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1b1b1d">2</text>
+    <text x="150" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Index</text>
+    <text x="150" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#b0b0b0">Store and understand</text>
+    <text x="150" y="277" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#b0b0b0">page content</text>
+  </g>
+  <path d="M820 350H870" stroke="#3dcf91" stroke-width="8" stroke-linecap="round"/>
+  <path d="M850 330L880 350L850 370" fill="none" stroke="#3dcf91" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(890 180)">
+    <rect width="300" height="340" rx="28" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="150" cy="90" r="42" fill="#3dcf91"/>
+    <text x="150" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#1b1b1d">3</text>
+    <text x="150" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Rank</text>
+    <text x="150" y="245" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#b0b0b0">Score relevance</text>
+    <text x="150" y="277" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#b0b0b0">for each query</text>
+  </g>
+</svg>

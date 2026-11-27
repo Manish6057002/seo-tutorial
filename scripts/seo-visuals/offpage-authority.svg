@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <circle cx="640" cy="360" r="110" fill="none" stroke="rgba(61,207,145,0.25)" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="640" cy="360" r="90" fill="#3dcf91"/>
+  <text x="640" y="350" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b1b1d">Your</text>
+  <text x="640" y="385" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b1b1d">Site</text>
+  <circle cx="250" cy="180" r="58" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+  <text x="250" y="188" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Site A</text>
+  <path d="M300 210L560 320" stroke="#3dcf91" stroke-width="4"/>
+  <text x="160" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">Backlinks</text>
+  <circle cx="1030" cy="180" r="58" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+  <text x="1030" y="188" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Site B</text>
+  <path d="M980 210L720 320" stroke="#3dcf91" stroke-width="4"/>
+  <text x="1100" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">Mentions</text>
+  <circle cx="220" cy="520" r="58" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+  <text x="220" y="528" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">PR</text>
+  <path d="M275 490L565 400" stroke="#3dcf91" stroke-width="4"/>
+  <text x="120" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">Digital PR</text>
+  <circle cx="1060" cy="520" r="58" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+  <text x="1060" y="528" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Reviews</text>
+  <path d="M1005 490L715 400" stroke="#3dcf91" stroke-width="4"/>
+  <text x="1080" y="610" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">Trust</text>
+</svg>

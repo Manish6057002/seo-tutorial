@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(80 160)">
+    <rect width="260" height="380" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="130" cy="90" r="44" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="130" cy="90" r="18" fill="none" stroke="#3dcf91" stroke-width="5"/>
+    <path d="M145 105l22 22" stroke="#3dcf91" stroke-width="5" stroke-linecap="round"/>
+    <text x="130" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Discover</text>
+    <text x="130" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Can engines</text>
+    <text x="130" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">find the page?</text>
+  </g>
+  <g transform="translate(370 160)">
+    <rect width="260" height="380" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="130" cy="90" r="44" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="3"/>
+    <rect x="108" y="68" width="44" height="44" rx="6" fill="none" stroke="#3dcf91" stroke-width="5"/>
+    <path d="M118 84h24M118 96h18M118 108h20" stroke="#3dcf91" stroke-width="4" stroke-linecap="round"/>
+    <text x="130" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Understand</text>
+    <text x="130" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Is the topic</text>
+    <text x="130" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">clear &amp; relevant?</text>
+  </g>
+  <g transform="translate(660 160)">
+    <rect width="260" height="380" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="130" cy="90" r="44" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="3"/>
+    <path d="M112 98l14 14 28-32" fill="none" stroke="#3dcf91" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="130" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Trust</text>
+    <text x="130" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Why rank this</text>
+    <text x="130" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">over others?</text>
+  </g>
+  <g transform="translate(950 160)">
+    <rect width="260" height="380" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="130" cy="90" r="44" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="3"/>
+    <rect x="106" y="68" width="48" height="36" rx="6" fill="none" stroke="#3dcf91" stroke-width="5"/>
+    <path d="M118 118h24" stroke="#3dcf91" stroke-width="5" stroke-linecap="round"/>
+    <text x="130" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Present</text>
+    <text x="130" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Earn the click</text>
+    <text x="130" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">&amp; the visit</text>
+  </g>
+</svg>

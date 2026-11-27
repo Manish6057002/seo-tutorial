@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(70 140)">
+    <rect width="270" height="420" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <rect x="40" y="50" width="190" height="70" rx="12" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="2"/>
+    <text x="135" y="95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#3dcf91">robots.txt</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff">Allow / Disallow</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Controls crawling</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">not ranking</text>
+  </g>
+  <g transform="translate(360 140)">
+    <rect width="270" height="420" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <rect x="40" y="50" width="190" height="70" rx="12" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="2"/>
+    <text x="135" y="95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#3dcf91">Sitemap</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff">XML URL list</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Canonical,</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">indexable pages</text>
+  </g>
+  <g transform="translate(650 140)">
+    <rect width="270" height="420" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <rect x="40" y="50" width="190" height="70" rx="12" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="2"/>
+    <text x="135" y="95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">Canonical</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff">Preferred URL</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Consolidates</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">duplicates</text>
+  </g>
+  <g transform="translate(940 140)">
+    <rect width="270" height="420" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <rect x="40" y="50" width="190" height="70" rx="12" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="2"/>
+    <text x="135" y="95" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#3dcf91">noindex</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#ffffff">Meta / header</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Keep thin pages</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">out of results</text>
+  </g>
+</svg>

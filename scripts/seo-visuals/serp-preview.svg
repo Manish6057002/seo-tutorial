@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <text x="80" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">SERP Preview</text>
+  <rect x="80" y="110" width="820" height="420" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="2"/>
+  <text x="120" y="180" font-family="Arial, sans-serif" font-size="18" fill="#b0b0b0">example.com › blog › meta-descriptions</text>
+  <text x="120" y="240" font-family="Arial, sans-serif" font-size="34" fill="#8ab4f8">How to Write Meta Descriptions That Get Clicks</text>
+  <text x="120" y="310" font-family="Arial, sans-serif" font-size="22" fill="#bdc1c6">Learn a simple formula for meta descriptions, see</text>
+  <text x="120" y="345" font-family="Arial, sans-serif" font-size="22" fill="#bdc1c6">before/after examples, and copy a checklist you can use.</text>
+  <path d="M940 170H1080" stroke="#3dcf91" stroke-width="3"/><circle cx="1080" cy="170" r="7" fill="#3dcf91"/>
+  <text x="1100" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#3dcf91">URL</text>
+  <path d="M940 230H1080" stroke="#3dcf91" stroke-width="3"/><circle cx="1080" cy="230" r="7" fill="#3dcf91"/>
+  <text x="1100" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#3dcf91">Title</text>
+  <path d="M940 320H1080" stroke="#3dcf91" stroke-width="3"/><circle cx="1080" cy="320" r="7" fill="#3dcf91"/>
+  <text x="1100" y="328" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#3dcf91">Description</text>
+  <rect x="120" y="420" width="220" height="48" rx="12" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="2"/>
+  <text x="230" y="451" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#3dcf91">Search snippet</text>
+</svg>

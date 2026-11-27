@@ -1,0 +1,28 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <text x="70" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Open Graph Preview</text>
+  <rect x="70" y="90" width="520" height="520" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="2"/>
+  <rect x="70" y="90" width="520" height="250" rx="24" fill="#2a2f2d"/>
+  <rect x="70" y="250" width="520" height="90" fill="#2a2f2d"/>
+  <text x="330" y="220" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">og:image</text>
+  <text x="100" y="380" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#8a8a8a">EXAMPLE.COM</text>
+  <text x="100" y="425" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Technical SEO Audit Checklist</text>
+  <text x="100" y="475" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">25 checks for crawl, index, speed,</text>
+  <text x="100" y="505" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">and schema.</text>
+  <path d="M620 200H760" stroke="#3dcf91" stroke-width="3"/><circle cx="760" cy="200" r="7" fill="#3dcf91"/>
+  <text x="780" y="208" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">og:image</text>
+  <path d="M620 380H760" stroke="#3dcf91" stroke-width="3"/><circle cx="760" cy="380" r="7" fill="#3dcf91"/>
+  <text x="780" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">og:url / domain</text>
+  <path d="M620 420H760" stroke="#3dcf91" stroke-width="3"/><circle cx="760" cy="420" r="7" fill="#3dcf91"/>
+  <text x="780" y="428" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">og:title</text>
+  <path d="M620 485H760" stroke="#3dcf91" stroke-width="3"/><circle cx="760" cy="485" r="7" fill="#3dcf91"/>
+  <text x="780" y="493" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">og:description</text>
+
+  <text x="780" y="60" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Twitter Card</text>
+  <rect x="780" y="90" width="420" height="360" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="2"/>
+  <rect x="780" y="90" width="420" height="180" rx="24" fill="#2a2f2d"/>
+  <text x="990" y="185" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#3dcf91">summary_large_image</text>
+  <text x="810" y="310" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#8a8a8a">@yourbrand</text>
+  <text x="810" y="350" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Technical SEO Audit</text>
+  <text x="810" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#b0b0b0">twitter:title + description</text>
+</svg>

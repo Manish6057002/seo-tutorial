@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <g transform="translate(70 150)">
+    <rect width="270" height="400" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="135" cy="90" r="42" fill="#3dcf91"/>
+    <text x="135" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#1b1b1d">Follow</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Editorial</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Passes ranking</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">value by default</text>
+    <text x="135" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#3dcf91">Citations / guides</text>
+  </g>
+  <g transform="translate(360 150)">
+    <rect width="270" height="400" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="135" cy="90" r="42" fill="rgba(61,207,145,0.2)" stroke="#3dcf91" stroke-width="3"/>
+    <text x="135" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#3dcf91">nofollow</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Untrusted</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Hint: don’t use</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">for ranking</text>
+    <text x="135" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#3dcf91">Comments / UGC</text>
+  </g>
+  <g transform="translate(650 150)">
+    <rect width="270" height="400" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="135" cy="90" r="42" fill="rgba(61,207,145,0.2)" stroke="#3dcf91" stroke-width="3"/>
+    <text x="135" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#3dcf91">sponsored</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Paid</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Affiliate or ad</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">relationship</text>
+    <text x="135" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#3dcf91">Sponsorships</text>
+  </g>
+  <g transform="translate(940 150)">
+    <rect width="270" height="400" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <circle cx="135" cy="90" r="42" fill="rgba(61,207,145,0.2)" stroke="#3dcf91" stroke-width="3"/>
+    <text x="135" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">ugc</text>
+    <text x="135" y="200" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">User-gen</text>
+    <text x="135" y="250" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">Forums, profiles,</text>
+    <text x="135" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#b0b0b0">community posts</text>
+    <text x="135" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#3dcf91">rel="ugc"</text>
+  </g>
+</svg>
