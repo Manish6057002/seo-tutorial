@@ -1,0 +1,93 @@
+---
+sidebar_position: 3
+title: GA4 Reports for SEO
+description: The GA4 reports that matter for SEO — organic traffic, landing pages, key events, and Search Console.
+---
+
+import VisualFigure from '@site/src/components/VisualFigure';
+
+# GA4 Reports for SEO
+
+You do not need every GA4 report. For SEO, open the same four views weekly and filter to **Organic Search**.
+
+<VisualFigure
+  src="/img/seo/ga4-seo-reports.webp"
+  alt="Four SEO report cards: traffic acquisition, landing page, key events, Search Console"
+  caption="Weekly SEO stack in GA4: Traffic acquisition, Landing page, Key events, plus linked Search Console reports."
+/>
+
+## 1. Traffic acquisition (how much SEO traffic?)
+
+**Path:** Reports → Acquisition → Traffic acquisition  
+
+1. Find **Session default channel group**.  
+2. Focus on **Organic Search** (or filter the report to it).  
+3. Watch sessions, engaged sessions, and key events over time.
+
+Optional: use **Session source / medium** = `google / organic` when you want Google-only organic.
+
+## 2. Landing page (which pages get SEO visits?)
+
+**Path:** Reports → Engagement → Landing page  
+
+1. Filter to **Organic Search**.  
+2. Sort by sessions.  
+3. Add **key events** (and revenue if you sell).  
+
+Look for:
+
+| Pattern | Likely action |
+| --- | --- |
+| High traffic, low key events | Fix intent match, CTA, internal links |
+| Rising traffic after a rewrite | Keep improving that template |
+| Traffic drop on a money page | Check rankings in Search Console + technical health |
+
+## 3. Key events (did organic convert?)
+
+**Path:** Reports → Engagement → Key events  
+
+Filter to Organic Search sessions when available, or build an exploration with:
+
+- Dimension: Session default channel group  
+- Metric: Key events  
+
+This is the report that turns SEO from “more visits” into “more business.”
+
+## 4. Search Console reports inside GA4
+
+After linking and publishing the collection:
+
+| Report | What you see |
+| --- | --- |
+| **Google Organic Search Queries** | Queries, clicks, CTR, position (Search Console metrics) |
+| **Google Organic Search Traffic** | Landing pages with GSC + GA4 engagement context |
+
+Remember: Search Console data can lag (~48 hours) and only retains about **16 months**. ([Google help](https://support.google.com/analytics/answer/10737381))
+
+## Why clicks ≠ sessions
+
+| Search Console | GA4 |
+| --- | --- |
+| Counts a **click** from Google results | Counts a **session** of on-site activity |
+
+They measure different things (consent, bots, multi-tab behavior, attribution rules, and more). Use them to spot **trends in the same direction**, not to force identical totals. ([Google comparison guide](https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console))
+
+## A simple weekly SEO dashboard checklist
+
+1. Organic sessions vs last period (and vs last year if seasonality matters).  
+2. Top organic landing pages — any “traffic without key events”?  
+3. Key events from Organic Search — up or down?  
+4. In Search Console (or linked GA4 reports): queries with impressions but weak CTR.  
+5. Note one page to improve next week — then re-check analytics after the change.
+
+## Recommended free tools pair
+
+| Tool | Job |
+| --- | --- |
+| [Google Search Console](https://search.google.com/search-console) | Visibility before the click |
+| [Google Analytics 4](https://analytics.google.com/) | Behavior and conversions after the click |
+| [PageSpeed Insights](https://pagespeed.web.dev/) | Experience issues that hurt engagement |
+
+## Practice
+
+Test yourself in the **[Analytics Exercise](./exercise)**.

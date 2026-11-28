@@ -1,0 +1,62 @@
+---
+sidebar_position: 1
+title: Analytics for SEO
+description: Why SEO needs analytics — Search Console before the click, GA4 after the click.
+---
+
+import VisualFigure from '@site/src/components/VisualFigure';
+
+# Analytics for SEO
+
+SEO work is incomplete until you can answer: **Did rankings turn into visits — and did those visits help the business?**
+
+That is what analytics is for. In this section you will learn **Google Analytics 4 (GA4)** in plain language, focused on SEO — not every GA4 feature.
+
+<VisualFigure
+  src="/img/seo/gsc-vs-ga4.webp"
+  alt="Search Console covers before the click; GA4 covers after the click"
+  caption="Search Console shows visibility and clicks. GA4 shows what people do after they land."
+/>
+
+## The simple split
+
+| Tool | Sees | SEO question it answers |
+| --- | --- | --- |
+| **Google Search Console** | Impressions, clicks, CTR, position, queries, indexing | Are we visible? Are titles earning clicks? |
+| **Google Analytics 4** | Sessions, landing pages, engagement, key events, revenue | Did organic visitors engage and convert? |
+
+You need **both**. Search Console cannot prove conversions. GA4 cannot show the search query that earned the impression.
+
+:::tip Official guidance
+Google recommends using Search Console and Analytics together for SEO — and reminds you the numbers will not match exactly because the tools count differently. ([Google — Search Console & Analytics](https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console))
+:::
+
+## What “good” SEO analytics looks like
+
+| Goal | What to watch |
+| --- | --- |
+| Visibility | Impressions + clicks on target queries (Search Console) |
+| Traffic quality | Organic sessions and engaged sessions (GA4) |
+| Page value | Landing pages with traffic but weak key events (GA4) |
+| Business outcome | Organic key events / revenue (GA4) |
+| Health | Index coverage + Core Web Vitals (Search Console) |
+
+## Common beginner mistakes
+
+| Mistake | Better habit |
+| --- | --- |
+| Only watching total users | Filter to **Organic Search** |
+| Celebrating traffic with no goals | Mark real **key events** (leads, purchases, signups) |
+| Expecting GSC clicks = GA4 sessions | Compare trends, not exact totals |
+| Ignoring landing pages | Optimize pages that get traffic but no action |
+| Never linking GSC ↔ GA4 | Link them and publish the Search Console reports |
+
+## What you will learn next
+
+1. **[GA4 Basics](./ga4-basics)** — create a property, get a Measurement ID (`G-…`), install the tag, mark key events  
+2. **[GA4 Reports for SEO](./reports-for-seo)** — the weekly reports that matter  
+3. **[Analytics Exercise](./exercise)** — quick MCQ check  
+
+:::info Already know on-page / technical SEO?
+Start here after you can ship page improvements — analytics proves whether those changes worked.
+:::

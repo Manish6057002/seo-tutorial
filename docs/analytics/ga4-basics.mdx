@@ -1,0 +1,102 @@
+---
+sidebar_position: 2
+title: GA4 Basics
+description: Easy Google Analytics 4 setup for SEO — property, Measurement ID, tag install, and key events.
+---
+
+import VisualFigure from '@site/src/components/VisualFigure';
+
+# GA4 Basics (easy start)
+
+**Google Analytics 4 (GA4)** is Google’s current analytics product. It tracks **events** (things people do) instead of the old Universal Analytics “session + pageview” model alone.
+
+For SEO, you only need a clean setup and a few meaningful goals.
+
+<VisualFigure
+  src="/img/seo/ga4-setup.webp"
+  alt="Four GA4 setup steps: property, web stream, install tag, mark events"
+  caption="Four steps: Property → Web stream (G-ID) → Install tag → Mark key events."
+/>
+
+## Step 1 — Create a GA4 property
+
+1. Open [Google Analytics](https://analytics.google.com/).  
+2. Create an **Account** (if needed) and a **GA4 property** for your site.  
+3. Choose a **Web** data stream and enter your website URL.
+
+You now have a place where data will land.
+
+## Step 2 — Copy your Measurement ID
+
+In the web stream details you will see a **Measurement ID** like:
+
+```text
+G-XXXXXXXXXX
+```
+
+That ID is how your site talks to this GA4 property. Keep it private in public repos if you prefer — but it is designed to appear in the browser.
+
+## Step 3 — Install the tag
+
+Pick one method (do not double-install both on every page unless you know what you are doing).
+
+### Option A — gtag.js (simple sites)
+
+Place Google’s global site tag in the `<head>` of every page (snippet comes from your GA4 admin). Conceptually:
+
+```html
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+```
+
+### Option B — Google Tag Manager (teams / many tags)
+
+1. Install the GTM container once.  
+2. Add a **Google Analytics: GA4 Configuration** tag with your Measurement ID.  
+3. Trigger it on All Pages.
+
+:::tip Verify it works
+Use GA4 **Admin → Realtime** (or DebugView) after loading your site. You should see yourself as an active user within a minute or two.
+:::
+
+## Step 4 — Mark key events (your SEO “goals”)
+
+GA4 automatically collects many events (page views, scrolls, outbound clicks — depending on enhanced measurement). For SEO reporting, mark **business outcomes** as **key events**:
+
+| Good key events | Usually not enough alone |
+| --- | --- |
+| `generate_lead` / form submit | `scroll` |
+| `sign_up` | `page_view` |
+| `purchase` | `session_start` |
+| `book_demo` | Random button clicks |
+
+In GA4: **Admin → Data display → Events** → toggle **Mark as key event** on the events that matter.
+
+## Step 5 — Link Search Console (highly recommended)
+
+1. In GA4 Admin, open **Product links → Search Console links**.  
+2. Link your verified Search Console property to the correct **web stream**.  
+3. In **Reports → Library**, find the **Search Console** collection and **Publish** it.
+
+Then GA4 can show organic query / traffic reports next to engagement. ([Google — Search Console integration](https://support.google.com/analytics/answer/10737381))
+
+## Mini glossary
+
+| Term | Plain meaning |
+| --- | --- |
+| **Property** | Your GA4 “project” for a brand/site |
+| **Data stream** | The website (or app) feeding that property |
+| **Measurement ID** | `G-…` code used by the tag |
+| **Event** | Something that happened (page view, click, purchase) |
+| **Key event** | An event you care about as a conversion |
+| **Organic Search** | Visits from unpaid search results |
+
+## Next
+
+Go to **[GA4 Reports for SEO](./reports-for-seo)** to see exactly which screens to open each week.

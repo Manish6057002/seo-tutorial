@@ -1,0 +1,84 @@
+---
+sidebar_position: 4
+title: Analytics Exercise
+description: Multiple-choice practice on GA4, Search Console, and SEO measurement basics.
+---
+
+import McqQuiz from '@site/src/components/McqQuiz';
+
+# Analytics Exercise
+
+Quick MCQs on measuring SEO with GA4 and Search Console.
+
+<McqQuiz
+  title="Analytics (GA4) — MCQ practice"
+  questions={[
+    {
+      id: 'an1',
+      prompt: 'What does Search Console mainly show for SEO?',
+      options: [
+        'Purchase revenue only',
+        'Visibility before the click (impressions, clicks, queries, position)',
+        'Server CPU temperature',
+        'Email open rates',
+      ],
+      answerIndex: 1,
+      explanation:
+        'Search Console covers search visibility and clicks. GA4 covers what happens after people land.',
+    },
+    {
+      id: 'an2',
+      prompt: 'A GA4 Measurement ID usually looks like…',
+      options: ['UA-12345-1 only', 'G-XXXXXXXXXX', 'SKU-SEO-99', 'HTTP/2'],
+      answerIndex: 1,
+      explanation: 'GA4 web streams use a Measurement ID in the form G-…',
+    },
+    {
+      id: 'an3',
+      prompt: 'For SEO reporting in GA4, which channel filter is most useful?',
+      options: ['Direct only', 'Organic Search', 'SMS', 'Print'],
+      answerIndex: 1,
+      explanation:
+        'Filter Traffic acquisition / Landing page views to Organic Search (or google / organic).',
+    },
+    {
+      id: 'an4',
+      prompt: 'Which is the best example of a key event for SEO business value?',
+      options: [
+        'Every scroll to 90%',
+        'A lead form submit or purchase',
+        'Any mouse movement',
+        'Loading the favicon',
+      ],
+      answerIndex: 1,
+      explanation:
+        'Mark outcomes that matter (leads, signups, purchases) as key events — not vanity engagement alone.',
+    },
+    {
+      id: 'an5',
+      prompt: 'Why might Search Console clicks and GA4 organic sessions not match?',
+      options: [
+        'Because one of them is always broken',
+        'They count different things with different rules',
+        'GA4 cannot track websites',
+        'Search Console only works on mobile',
+      ],
+      answerIndex: 1,
+      explanation:
+        'Clicks and sessions are different metrics; Google expects discrepancies. Compare trends, not exact totals.',
+    },
+    {
+      id: 'an6',
+      prompt: 'After linking Search Console to GA4, what extra step unlocks the reports in the left nav?',
+      options: [
+        'Delete all events',
+        'Publish the Search Console collection from Reports → Library',
+        'Turn off enhanced measurement forever',
+        'Switch back to Universal Analytics',
+      ],
+      answerIndex: 1,
+      explanation:
+        'The Search Console report collection is unpublished by default — publish it from the Library.',
+    },
+  ]}
+/>

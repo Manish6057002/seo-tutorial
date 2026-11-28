@@ -77,6 +77,12 @@ const DOC_ICONS: Record<string, IconComponent> = {
   'fundamentals/seo-vs-channels': HiOutlinePresentationChartLine,
   'fundamentals/exercise': HiOutlineQuestionMarkCircle,
 
+  // Analytics
+  'analytics/overview': HiOutlineChartBar,
+  'analytics/ga4-basics': HiOutlinePresentationChartLine,
+  'analytics/reports-for-seo': HiOutlineClipboardDocumentList,
+  'analytics/exercise': HiOutlineQuestionMarkCircle,
+
   // Examples
   'examples/worked-page': HiOutlineDocumentText,
   'examples/html-templates': HiOutlineCodeBracket,

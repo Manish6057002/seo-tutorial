@@ -6,6 +6,7 @@ import {
   HiOutlineGlobeAlt,
   HiOutlineCog6Tooth,
   HiOutlineClipboardDocumentList,
+  HiOutlineChartBar,
   HiOutlineMagnifyingGlass,
   HiOutlineQuestionMarkCircle,
 } from 'react-icons/hi2';
@@ -42,6 +43,12 @@ const topics: Topic[] = [
     description: 'Crawlability, indexing, Core Web Vitals, and structured data.',
     to: '/technical/overview',
     icon: <HiOutlineCog6Tooth aria-hidden />,
+  },
+  {
+    title: 'Analytics (GA4)',
+    description: 'Measure SEO with Google Analytics 4, key events, and Search Console.',
+    to: '/analytics/overview',
+    icon: <HiOutlineChartBar aria-hidden />,
   },
   {
     title: 'Examples & Checklists',

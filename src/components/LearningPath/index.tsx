@@ -37,6 +37,11 @@ const steps = [
     icon: <HiOutlineLink aria-hidden />,
   },
   {
+    label: 'Analytics',
+    to: '/analytics/overview',
+    icon: <HiOutlineChartBar aria-hidden />,
+  },
+  {
     label: 'Preview Lab',
     to: '/seo-preview',
     icon: <HiOutlineMagnifyingGlass aria-hidden />,
