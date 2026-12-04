@@ -46,6 +46,11 @@ const steps = [
     to: '/seo-preview',
     icon: <HiOutlineMagnifyingGlass aria-hidden />,
   },
+  {
+    label: 'Crawl Lab',
+    to: '/crawl-lab',
+    icon: <HiOutlineCpuChip aria-hidden />,
+  },
 ];
 
 export default function LearningPath(): ReactNode {

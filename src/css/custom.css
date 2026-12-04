@@ -122,3 +122,103 @@ h4,
 .navbar__brand {
   align-items: center;
 }
+
+/* Tables: one layout context so header columns match body columns */
+.seo-table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+.markdown table,
+.seo-table-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+  display: table;
+}
+
+.markdown th,
+.markdown td,
+.seo-table-scroll th,
+.seo-table-scroll td {
+  vertical-align: top;
+}
+
+/* Bottom prev/next pagination */
+.pagination-nav {
+  gap: 0.75rem;
+}
+
+.pagination-nav__link {
+  min-width: 0;
+}
+
+.pagination-nav__label,
+.pagination-nav__sublabel {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Docusaurus Tabs */
+.tabs {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  flex-wrap: nowrap;
+}
+
+.tabs__item {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+@media screen and (max-width: 996px) {
+  /* Keep a real <table> so header/body columns share widths; scroll the wrapper */
+  .seo-table-scroll table,
+  .markdown table {
+    width: max-content;
+    min-width: 100%;
+    table-layout: auto;
+    display: table;
+  }
+
+  .seo-table-scroll th,
+  .seo-table-scroll td,
+  .markdown th,
+  .markdown td {
+    font-size: 0.88rem;
+    padding: 0.55rem 0.85rem;
+    white-space: nowrap;
+    word-break: normal;
+    overflow-wrap: normal;
+    min-width: 7.5rem;
+  }
+
+  /* Stack prev/next; Infima pins next to column 2 */
+  .pagination-nav {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 0.75rem;
+  }
+
+  .pagination-nav__link--prev,
+  .pagination-nav__link--next {
+    grid-column: 1 / -1 !important;
+    width: 100%;
+    text-align: start;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .seo-table-scroll th,
+  .seo-table-scroll td,
+  .markdown th,
+  .markdown td {
+    font-size: 0.84rem;
+    padding: 0.5rem 0.75rem;
+    min-width: 8rem;
+  }
+}

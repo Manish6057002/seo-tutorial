@@ -8,6 +8,7 @@ import {
   HiOutlineClipboardDocumentList,
   HiOutlineChartBar,
   HiOutlineMagnifyingGlass,
+  HiOutlineCpuChip,
   HiOutlineQuestionMarkCircle,
 } from 'react-icons/hi2';
 import styles from './styles.module.css';
@@ -61,6 +62,12 @@ const topics: Topic[] = [
     description: 'Live Google-style snippet preview for titles and meta descriptions.',
     to: '/seo-preview',
     icon: <HiOutlineMagnifyingGlass aria-hidden />,
+  },
+  {
+    title: 'Crawl Lab',
+    description: 'Interactive crawler simulator with robots.txt, queue, and sitemap seeding.',
+    to: '/crawl-lab',
+    icon: <HiOutlineCpuChip aria-hidden />,
   },
   {
     title: 'On-Page Exercise',
