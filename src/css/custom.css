@@ -123,6 +123,13 @@ h4,
   align-items: center;
 }
 
+/* Keep dark-mode control easy to tap in the mobile topbar */
+@media screen and (max-width: 996px) {
+  .navbar__items--right .clean-btn {
+    margin-right: 0.15rem;
+  }
+}
+
 /* Tables: one layout context so header columns match body columns */
 .seo-table-scroll {
   width: 100%;

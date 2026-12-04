@@ -1,0 +1,8 @@
+/*
+Keep color mode toggle visible in the topbar on mobile.
+(Default Docusaurus theme hides it below 996px and puts it in the sidebar.)
+*/
+
+:global(.navbar__items--right) > :last-child {
+  padding-right: 0;
+}
