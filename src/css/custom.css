@@ -123,6 +123,111 @@ h4,
   align-items: center;
 }
 
+/* Admonitions / tips — clearer cards that match the SEO theme */
+.theme-admonition,
+.alert {
+  --seo-admonition-radius: 14px;
+  border-radius: var(--seo-admonition-radius) !important;
+  border-width: 1px !important;
+  border-left-width: 4px !important;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+  padding: 1rem 1.1rem 1.05rem !important;
+  margin: 1.35rem 0 !important;
+}
+
+.theme-admonition [class*='admonitionHeading'],
+.alert [class*='admonitionHeading'] {
+  font-family: var(--ifm-heading-font-family);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.45rem !important;
+}
+
+.theme-admonition [class*='admonitionContent'] > :first-child,
+.alert [class*='admonitionContent'] > :first-child {
+  margin-top: 0;
+}
+
+.theme-admonition [class*='admonitionContent'] > :last-child,
+.alert [class*='admonitionContent'] > :last-child {
+  margin-bottom: 0;
+}
+
+.theme-admonition a,
+.alert a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.12em;
+}
+
+.alert--tip,
+.theme-admonition-tip {
+  --ifm-alert-background-color: rgba(61, 207, 145, 0.12);
+  --ifm-alert-background-color-highlight: rgba(61, 207, 145, 0.18);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: #3dcf91;
+}
+
+.alert--info,
+.theme-admonition-info {
+  --ifm-alert-background-color: rgba(138, 180, 248, 0.12);
+  --ifm-alert-background-color-highlight: rgba(138, 180, 248, 0.18);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: #8ab4f8;
+}
+
+.alert--warning,
+.theme-admonition-warning,
+.alert--caution,
+.theme-admonition-caution {
+  --ifm-alert-background-color: rgba(242, 183, 5, 0.12);
+  --ifm-alert-background-color-highlight: rgba(242, 183, 5, 0.18);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: #f0b429;
+}
+
+.alert--danger,
+.theme-admonition-danger {
+  --ifm-alert-background-color: rgba(255, 142, 142, 0.12);
+  --ifm-alert-background-color-highlight: rgba(255, 142, 142, 0.18);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: #ff8e8e;
+}
+
+.alert--secondary,
+.theme-admonition-note,
+.alert--note {
+  --ifm-alert-background-color: rgba(176, 176, 176, 0.12);
+  --ifm-alert-background-color-highlight: rgba(176, 176, 176, 0.18);
+  --ifm-alert-foreground-color: var(--ifm-font-color-base);
+  --ifm-alert-border-color: #9aa0a6;
+}
+
+[data-theme='light'] .alert--tip,
+[data-theme='light'] .theme-admonition-tip {
+  --ifm-alert-background-color: rgba(20, 122, 85, 0.08);
+  --ifm-alert-background-color-highlight: rgba(20, 122, 85, 0.14);
+  --ifm-alert-border-color: #147a55;
+}
+
+[data-theme='light'] .alert--info,
+[data-theme='light'] .theme-admonition-info {
+  --ifm-alert-background-color: rgba(26, 115, 232, 0.08);
+  --ifm-alert-border-color: #1a73e8;
+}
+
+@media screen and (max-width: 996px) {
+  .theme-admonition,
+  .alert {
+    padding: 0.9rem 0.95rem !important;
+    border-radius: 12px !important;
+  }
+}
+
 /* Keep dark-mode control easy to tap in the mobile topbar */
 @media screen and (max-width: 996px) {
   .navbar__items--right .clean-btn {
