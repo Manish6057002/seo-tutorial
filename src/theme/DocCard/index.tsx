@@ -13,12 +13,14 @@ import {
   HiOutlineAcademicCap,
   HiOutlineBookOpen,
   HiOutlineChartBar,
+  HiOutlineChatBubbleLeftRight,
   HiOutlineClipboardDocumentCheck,
   HiOutlineClipboardDocumentList,
   HiOutlineCog6Tooth,
   HiOutlineCpuChip,
   HiOutlineDocumentText,
   HiOutlineGlobeAlt,
+  HiOutlineLightBulb,
   HiOutlineLink,
   HiOutlineListBullet,
   HiOutlineMagnifyingGlass,
@@ -87,6 +89,27 @@ const DOC_ICONS: Record<string, IconComponent> = {
   'examples/worked-page': HiOutlineDocumentText,
   'examples/html-templates': HiOutlineCodeBracket,
   'examples/full-audit': HiOutlineClipboardDocumentList,
+
+  // Specialized
+  'specialized/overview': HiOutlineMapPin,
+  'specialized/local-seo': HiOutlineMapPin,
+  'specialized/ecommerce-seo': HiOutlinePresentationChartLine,
+  'specialized/international-seo': HiOutlineGlobeAlt,
+  'specialized/content-seo': HiOutlineBookOpen,
+  'specialized/ai-seo': HiOutlineCpuChip,
+  'specialized/checklist': HiOutlineClipboardDocumentCheck,
+  'specialized/exercise': HiOutlineQuestionMarkCircle,
+
+  // Interviews
+  'interviews/overview': HiOutlineChatBubbleLeftRight,
+  'interviews/fundamentals': HiOutlineAcademicCap,
+  'interviews/on-page': HiOutlineDocumentText,
+  'interviews/off-page': HiOutlineLink,
+  'interviews/technical': HiOutlineCog6Tooth,
+  'interviews/analytics': HiOutlineChartBar,
+  'interviews/local-specialized': HiOutlineMapPin,
+  'interviews/tools-and-process': HiOutlineWrenchScrewdriver,
+  'interviews/scenarios': HiOutlineLightBulb,
 };
 
 function resolveDocId(item: PropSidebarItemLink): string | undefined {
