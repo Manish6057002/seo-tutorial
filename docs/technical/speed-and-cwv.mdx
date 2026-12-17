@@ -10,6 +10,10 @@ import VisualFigure from '@site/src/components/VisualFigure';
 
 Page experience affects users and can influence rankings. Focus on **field data** (Chrome UX Report) when available.
 
+:::tip[Field data over lab vanity]
+Lab scores in Lighthouse are useful for debugging. Ranking systems lean on **real-user (field)** Core Web Vitals when enough data exists.
+:::
+
 <VisualFigure
   src="/img/seo/core-web-vitals.webp"
   alt="Core Web Vitals cards for LCP, INP, and CLS with good thresholds"
@@ -32,6 +36,10 @@ Page experience affects users and can influence rankings. Focus on **field data*
 | Reduce server TTFB | CDN, caching, lean origin |
 | Critical CSS | Inline above-the-fold styles |
 | Avoid late-loading fonts | `font-display: swap`, preload key fonts |
+
+:::tip[Prioritize the LCP element]
+Find what paints largest (often the hero image or H1 block). Optimize that asset first before micro-tweaking everything else.
+:::
 
 ```html
 <link rel="preload" as="image" href="/img/hero.webp" fetchpriority="high" />
