@@ -20,6 +20,8 @@ const files = [
   "offpage-authority.svg",
   "backlink-types.svg",
   "core-web-vitals.svg",
+  "specialized-types.svg",
+  "local-seo-pack.svg",
 ];
 
 await fs.mkdir(outDir, { recursive: true });

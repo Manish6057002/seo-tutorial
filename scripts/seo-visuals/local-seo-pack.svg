@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b1b1d"/>
+  <text x="640" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">Local SEO visibility stack</text>
+
+  <g transform="translate(80 110)">
+    <rect width="560" height="520" rx="24" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="280" y="52" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Map Pack / Local Pack</text>
+    <rect x="40" y="80" width="480" height="120" rx="16" fill="#1b1b1d" stroke="rgba(61,207,145,0.5)" stroke-width="2"/>
+    <circle cx="88" cy="140" r="22" fill="rgba(61,207,145,0.15)" stroke="#3dcf91" stroke-width="3"/>
+    <text x="88" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#3dcf91">1</text>
+    <text x="130" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">City Dental Clinic</text>
+    <text x="130" y="158" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#b0b0b0">★ 4.9 · Open · 0.4 mi</text>
+
+    <rect x="40" y="220" width="480" height="120" rx="16" fill="#1b1b1d" stroke="rgba(61,207,145,0.35)" stroke-width="2"/>
+    <circle cx="88" cy="280" r="22" fill="rgba(61,207,145,0.12)" stroke="#3dcf91" stroke-width="3"/>
+    <text x="88" y="286" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#3dcf91">2</text>
+    <text x="130" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Smile Studio Downtown</text>
+    <text x="130" y="298" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#b0b0b0">★ 4.7 · Open · 0.8 mi</text>
+
+    <rect x="40" y="360" width="480" height="120" rx="16" fill="#1b1b1d" stroke="rgba(61,207,145,0.25)" stroke-width="2"/>
+    <circle cx="88" cy="420" r="22" fill="rgba(61,207,145,0.1)" stroke="#3dcf91" stroke-width="3"/>
+    <text x="88" y="426" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#3dcf91">3</text>
+    <text x="130" y="408" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Family Orthodontics</text>
+    <text x="130" y="438" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#b0b0b0">★ 4.6 · Closes 6 PM · 1.2 mi</text>
+  </g>
+
+  <g transform="translate(680 110)">
+    <rect width="520" height="150" rx="20" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="40" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">1. Google Business Profile</text>
+    <text x="40" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">Categories, hours, photos,</text>
+    <text x="40" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">posts, Q&amp;A, products</text>
+  </g>
+  <g transform="translate(680 285)">
+    <rect width="520" height="150" rx="20" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="40" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">2. Reviews &amp; NAP</text>
+    <text x="40" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">Consistent Name / Address / Phone</text>
+    <text x="40" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">+ real reviews you respond to</text>
+  </g>
+  <g transform="translate(680 460)">
+    <rect width="520" height="170" rx="20" fill="#242526" stroke="#3dcf91" stroke-width="3"/>
+    <text x="40" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#3dcf91">3. Local landing pages</text>
+    <text x="40" y="95" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">Service + city pages with unique</text>
+    <text x="40" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">proof, map embed, and CTAs —</text>
+    <text x="40" y="149" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#b0b0b0">not thin location spam</text>
+  </g>
+</svg>

@@ -1,0 +1,104 @@
+---
+sidebar_position: 3
+title: Ecommerce SEO
+description: Rank category and product pages with clean architecture, unique copy, Product schema, and crawl-safe filters.
+---
+
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
+# Ecommerce SEO
+
+**Ecommerce SEO** optimizes online stores so shoppers find **categories, products, and buying guides** in organic search — and convert after the click.
+
+It combines [on-page](/on-page/overview) relevance, [technical](/technical/overview) crawl control, and merchandising structure.
+
+:::tip[Categories often beat PDPs for head terms]
+Many money queries (“running shoes”, “wireless headphones”) are won by **category / hub pages**, while product pages win long-tail model queries.
+:::
+
+## Page types that matter
+
+| Page type | Job | SEO focus |
+| --- | --- | --- |
+| Homepage | Brand + navigation | Clear IA, featured categories |
+| Category / collection | Rank for head & mid-tail | Unique intro, filters UX, internal links |
+| Product detail (PDP) | Convert + rank long-tail | Unique copy, specs, reviews, Product schema |
+| Buying guides / blogs | Capture research intent | Link down to categories/PDPs |
+| Brand / comparison pages | Capture mid-funnel | Honest comparisons, stock links |
+
+## Information architecture
+
+```text
+Home
+ ├─ Category (Running shoes)
+ │   ├─ Subcategory (Trail)
+ │   └─ Product (Brand X Ultra 2)
+ └─ Guide (How to choose trail shoes) → links to category + top PDPs
+```
+
+- Keep hierarchy shallow enough to crawl (few clicks to money pages).  
+- Prefer one canonical URL per product (avoid duplicate color/size index bloat).  
+- Link related products and “complete the look” with descriptive anchors.
+
+## Faceted navigation (filters)
+
+Filters (size, color, price) create **infinite URL combinations**. Without rules, crawlers waste budget on thin duplicates.
+
+| Approach | When to use |
+| --- | --- |
+| `noindex` + follow useful filter combos | Thin or endless combinations |
+| Canonical to clean category | Filters that don’t change primary content much |
+| Indexable facet landing pages | High-demand combos with unique value (e.g. “size 12 trail shoes”) |
+| Parameter handling in robots / Search Console | Temporary cleanup while fixing templates |
+
+## On-page for products & categories
+
+| Element | Category page | Product page |
+| --- | --- | --- |
+| Title | `Trail Running Shoes — Free Shipping \| Brand` | `Brand X Ultra 2 Review & Specs` |
+| H1 | Matches category intent | Product name (not stuffed) |
+| Copy | Unique intro answering “who is this for?” | Benefits + specs + FAQs (not manufacturer paste only) |
+| Images | Lifestyle + category cues | Multiple angles; compressed; descriptive alt |
+| Schema | `CollectionPage` / ItemList where appropriate | `Product` + offers + reviews (accurate) |
+
+:::warning[Duplicate manufacturer descriptions]
+If every store uses the same vendor blurb, you have nothing unique to rank. Add original photos, fit notes, comparisons, and FAQs.
+:::
+
+## Technical ecommerce priorities
+
+1. Fast **LCP** on category grids and PDPs ([Core Web Vitals](/technical/speed-and-cwv)).  
+2. Crawlable HTML for primary product content (don’t hide everything behind tabs only).  
+3. XML sitemaps for products/categories; exclude filtered junk.  
+4. Correct canonicals for variants and tracking parameters.  
+5. Structured data that matches visible price/availability.
+
+## Measurement
+
+| Metric | Why |
+| --- | --- |
+| Organic revenue / purchases (GA4) | Business outcome |
+| Landing page conversion by category/PDP | Find traffic without sales |
+| Index coverage of product URLs | Spot over-index or missing SKUs |
+| Internal search queries on-site | Content gap ideas |
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Should every SKU be indexed?",
+    answer: "Index products that can satisfy a search and be purchased. Out-of-stock forever, thin variants, and pure parameter URLs often should not compete in the index.",
+  },
+  {
+    question: "Do marketplace listings replace site SEO?",
+    answer: "Marketplaces can drive sales, but your own site builds brand equity and margins. Treat Amazon/etc. as a channel, not a substitute for category SEO.",
+  },
+  {
+    question: "Is Product schema required?",
+    answer: "Not required to rank, but accurate Product markup helps eligibility for rich results and clearer understanding of offers.",
+  }
+  ]}
+/>
+
+Next: **[International SEO](./international-seo)**

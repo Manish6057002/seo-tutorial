@@ -10,6 +10,7 @@ import {
   HiOutlineMagnifyingGlass,
   HiOutlineCpuChip,
   HiOutlineQuestionMarkCircle,
+  HiOutlineMapPin,
 } from 'react-icons/hi2';
 import styles from './styles.module.css';
 
@@ -44,6 +45,12 @@ const topics: Topic[] = [
     description: 'Crawlability, indexing, Core Web Vitals, and structured data.',
     to: '/technical/overview',
     icon: <HiOutlineCog6Tooth aria-hidden />,
+  },
+  {
+    title: 'Local & Specialized',
+    description: 'Local, Ecommerce, International, Content, and AI search SEO.',
+    to: '/specialized/overview',
+    icon: <HiOutlineMapPin aria-hidden />,
   },
   {
     title: 'Analytics (GA4)',

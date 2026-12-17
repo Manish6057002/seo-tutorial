@@ -7,6 +7,7 @@ import {
   HiOutlineLink,
   HiOutlineDocumentText,
   HiOutlineMagnifyingGlass,
+  HiOutlineMapPin,
 } from 'react-icons/hi2';
 import styles from './styles.module.css';
 
@@ -35,6 +36,11 @@ const steps = [
     label: 'Off-Page',
     to: '/off-page/overview',
     icon: <HiOutlineLink aria-hidden />,
+  },
+  {
+    label: 'Local & more',
+    to: '/specialized/overview',
+    icon: <HiOutlineMapPin aria-hidden />,
   },
   {
     label: 'Analytics',

@@ -1,0 +1,89 @@
+---
+sidebar_position: 4
+title: International SEO
+description: Target multiple countries and languages with the right URL structure, hreflang, and localized content.
+---
+
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
+# International SEO
+
+**International SEO** helps the right language and country version of your site appear for users in different regions — without duplicate-content chaos.
+
+:::tip[Localize intent, not just words]
+Translating strings is not enough. Search phrasing, currency, shipping, and proof points change by market.
+:::
+
+## Choose a URL strategy
+
+| Pattern | Example | Pros | Cons |
+| --- | --- | --- | --- |
+| **ccTLD** | `example.de` | Strong geo signal | Costly; authority split |
+| **Subdomain** | `de.example.com` | Flexible hosting | Weaker geo than ccTLD; more ops |
+| **Subdirectory** | `example.com/de/` | Consolidates authority | Needs careful hreflang |
+
+Most growing brands start with **subdirectories** unless legal/brand needs demand ccTLDs.
+
+## hreflang essentials
+
+`hreflang` tells search engines which URL is the alternate for a language/region.
+
+```html
+<link rel="alternate" hreflang="en-us" href="https://example.com/us/shoes/" />
+<link rel="alternate" hreflang="en-gb" href="https://example.com/uk/shoes/" />
+<link rel="alternate" hreflang="de" href="https://example.com/de/schuhe/" />
+<link rel="alternate" hreflang="x-default" href="https://example.com/" />
+```
+
+Rules that prevent pain:
+
+- Reciprocal annotations (A ↔ B).  
+- Self-referencing hreflang on each page.  
+- Matching canonicals (don’t canonicalize away the alternate you declare).  
+- Valid language (`de`) or language-region (`en-gb`) codes.  
+- Use `x-default` for the fallback chooser / global page.
+
+## Content & UX localization
+
+| Do | Don’t |
+| --- | --- |
+| Native-quality copy and local keywords | Auto-translate without review |
+| Local currency, taxes, shipping promises | Show US-only CTAs on EU pages |
+| Local proof (reviews, case studies, payment logos) | Reuse one phone number worldwide incorrectly |
+| Market-specific FAQs and policies | Cloak content by IP in ways that confuse crawlers |
+
+## Technical checklist
+
+1. Map every market template: home, key categories, top landing pages.  
+2. Implement hreflang via HTML, HTTP headers, or XML sitemaps — pick one primary system.  
+3. Avoid soft redirects that trap users or crawlers in the wrong locale.  
+4. Separate Search Console properties/sitemaps per major host if using ccTLDs.  
+5. Monitor international queries and wrong-country landings in Search Console.
+
+## When you need International SEO
+
+- You sell or ship to multiple countries.  
+- You publish major content in more than one language.  
+- Analytics shows significant traffic from regions you do not support well.  
+- Competitors outrank you with localized sites.
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Is hreflang a ranking boost?",
+    answer: "It is primarily a targeting signal so the correct alternate is shown — not a magic ranking boost by itself.",
+  },
+  {
+    question: "Can I rely only on auto-redirects by IP?",
+    answer: "No. Offer a clear locale switcher and correct hreflang. Aggressive IP redirects often break crawlers and frustrate travelers.",
+  },
+  {
+    question: "Do I need a separate site for every language?",
+    answer: "Not always. Start with high-value languages/markets. Thin machine-translated locales can hurt more than they help.",
+  }
+  ]}
+/>
+
+Next: **[Content SEO](./content-seo)**
