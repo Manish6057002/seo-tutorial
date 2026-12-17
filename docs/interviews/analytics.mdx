@@ -1,0 +1,58 @@
+---
+sidebar_position: 6
+title: Analytics Questions
+description: Interview Q&A on GA4, Search Console, SEO KPIs, and reporting.
+---
+
+import InterviewQA from '@site/src/components/InterviewQA';
+
+# Analytics Interview Questions
+
+Study guide: **[Analytics for SEO](/analytics/overview)** · **[GA4 Reports](/analytics/reports-for-seo)**
+
+<InterviewQA
+  items={[
+  {
+    question: "How do Search Console and GA4 differ for SEO?",
+    answer: "Search Console shows before-the-click visibility (queries, impressions, CTR, indexing). GA4 shows after-the-click behavior (sessions, engagement, conversions). You need both.",
+  },
+  {
+    question: "Why don’t GSC clicks match GA4 sessions?",
+    answer: "Different definitions and counting rules. Compare trends, not exact totals.",
+  },
+  {
+    question: "What is a key event in GA4?",
+    answer: "A conversion-style action you mark as important — lead submit, signup, purchase. For SEO, track organic landings that complete those events.",
+  },
+  {
+    question: "Which GA4 report matters most for SEO?",
+    answer: "Landing page (and traffic acquisition) filtered to Organic Search — where SEO traffic arrives and whether it converts.",
+  },
+  {
+    question: "What would your weekly SEO analytics ritual look like?",
+    answer: "GSC: clicks/CTR/position on targets and declining pages. GA4: organic sessions, landing pages, key events. Note shipped changes so you can attribute movement.",
+  },
+  {
+    question: "How do you know tracking works after install?",
+    answer: "Realtime or DebugView — load the site and confirm the hit; verify key events fire on test conversions.",
+  },
+  {
+    question: "Should you install gtag and GTM for the same GA4 property?",
+    answer: "Avoid double-counting. Pick one primary method for the GA4 config tag.",
+  },
+  {
+    question: "How do you prove SEO ROI to executives?",
+    answer: "Tie organic landing pages to revenue or qualified leads, show cost vs paid acquisition, and report incremental wins from specific SEO projects — not rankings alone.",
+  },
+  {
+    question: "What is a vanity metric in SEO reporting?",
+    answer: "Metrics that look good but don’t drive decisions — e.g. total impressions with no context, or average position without clicks/conversions.",
+  },
+  {
+    question: "How would you investigate a traffic drop?",
+    answer: "Segment organic only, check GSC coverage/manual actions, algorithm/seasonality, page-level losers, tracking breaks, and site changes — then prioritize fixes by revenue impact.",
+  }
+  ]}
+/>
+
+Next: **[Local & Specialized Questions](./local-specialized)**

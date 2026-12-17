@@ -11,6 +11,7 @@ import {
   HiOutlineCpuChip,
   HiOutlineQuestionMarkCircle,
   HiOutlineMapPin,
+  HiOutlineChatBubbleLeftRight,
 } from 'react-icons/hi2';
 import styles from './styles.module.css';
 
@@ -63,6 +64,12 @@ const topics: Topic[] = [
     description: 'Before/after rewrites, HTML templates, and a full audit flow.',
     to: '/category/examples--checklists',
     icon: <HiOutlineClipboardDocumentList aria-hidden />,
+  },
+  {
+    title: 'Interview Questions',
+    description: 'SEO interview Q&A by topic — fundamentals through scenario rounds.',
+    to: '/interviews/overview',
+    icon: <HiOutlineChatBubbleLeftRight aria-hidden />,
   },
   {
     title: 'Preview Lab',

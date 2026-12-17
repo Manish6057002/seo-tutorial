@@ -1,0 +1,58 @@
+---
+sidebar_position: 5
+title: Technical Questions
+description: Interview Q&A on crawling, indexing, robots, canonicals, Core Web Vitals, and schema.
+---
+
+import InterviewQA from '@site/src/components/InterviewQA';
+
+# Technical Interview Questions
+
+Study guide: **[Technical Overview](/technical/overview)** · **[Crawling & Indexing](/technical/crawling-and-indexing)**
+
+<InterviewQA
+  items={[
+  {
+    question: "What is technical SEO?",
+    answer: "Making sure search engines can discover, crawl, render, and index important URLs efficiently — and that pages deliver a fast, stable experience.",
+  },
+  {
+    question: "Crawl vs index — what’s the difference?",
+    answer: "Crawling is fetching/discovering URLs. Indexing is storing and understanding them for ranking. A crawled URL isn’t always indexed.",
+  },
+  {
+    question: "Does robots.txt prevent indexing?",
+    answer: "Not reliably. Disallow blocks crawling; a URL can still appear with limited info. Use noindex (while allowing crawl) to keep pages out of results.",
+  },
+  {
+    question: "When do you use a canonical tag?",
+    answer: "When duplicates or near-duplicates exist (parameters, HTTP/HTTPS, similar URLs). Point versions to the preferred URL and keep signals consistent.",
+  },
+  {
+    question: "301 vs 302 for SEO moves?",
+    answer: "Prefer 301 for permanent moves so signals consolidate. Use 302 for temporary redirects.",
+  },
+  {
+    question: "What are Core Web Vitals?",
+    answer: "LCP (loading), INP (interactivity), CLS (visual stability). They’re page-experience signals — relevance still comes first, but CWV helps in competitive SERPs.",
+  },
+  {
+    question: "Sitemap vs internal links — which matters more?",
+    answer: "Both help. Internal links are essential for discovery and authority flow; sitemaps help crawlers find important URLs faster.",
+  },
+  {
+    question: "What is crawl budget, and when do you care?",
+    answer: "Roughly how much Googlebot crawls over time. Critical on large/messy sites with parameter bloat, soft 404s, or infinite facets — less so on small clean sites.",
+  },
+  {
+    question: "Does schema guarantee rich results?",
+    answer: "No. It makes pages eligible. Markup must match visible content; Google decides whether to show enhancements.",
+  },
+  {
+    question: "How would you debug a page that isn’t ranking?",
+    answer: "URL Inspection first: crawlability, index status, canonical. Then intent/content quality, internal links, and competitive gap — don’t jump to links if it isn’t indexed.",
+  }
+  ]}
+/>
+
+Next: **[Analytics Interview Questions](./analytics)**

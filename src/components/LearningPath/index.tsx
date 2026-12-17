@@ -8,6 +8,7 @@ import {
   HiOutlineDocumentText,
   HiOutlineMagnifyingGlass,
   HiOutlineMapPin,
+  HiOutlineChatBubbleLeftRight,
 } from 'react-icons/hi2';
 import styles from './styles.module.css';
 
@@ -46,6 +47,11 @@ const steps = [
     label: 'Analytics',
     to: '/analytics/overview',
     icon: <HiOutlineChartBar aria-hidden />,
+  },
+  {
+    label: 'Interviews',
+    to: '/interviews/overview',
+    icon: <HiOutlineChatBubbleLeftRight aria-hidden />,
   },
   {
     label: 'Preview Lab',

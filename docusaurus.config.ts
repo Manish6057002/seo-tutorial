@@ -86,7 +86,24 @@ const config: Config = {
         width: 32,
         height: 32,
       },
-      items: [],
+      items: [
+        {
+          type: 'docSidebar',
+          sidebarId: 'tutorialSidebar',
+          position: 'left',
+          label: 'Tutorial',
+        },
+        {
+          to: '/interviews/overview',
+          label: 'Interview Questions',
+          position: 'left',
+        },
+        {
+          to: '/seo-preview',
+          label: 'Preview Lab',
+          position: 'right',
+        },
+      ],
     },
     prism: {
       theme: prismThemes.github,

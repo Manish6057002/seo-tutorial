@@ -1,0 +1,62 @@
+---
+sidebar_position: 8
+title: Tools & Process Questions
+description: Interview Q&A on SEO tools, workflows, reporting cadences, and how you work with teams.
+---
+
+import InterviewQA from '@site/src/components/InterviewQA';
+
+# Tools & Process Interview Questions
+
+Interviewers often ask **which tools you use and how you run the work** — not just definitions.
+
+:::tip[Frame tools by problem]
+Say: “For X I use Y because…” e.g. Search Console for queries/CTR, a crawler for template issues, GA4 for conversions.
+:::
+
+<InterviewQA
+  items={[
+  {
+    question: "What SEO tools do you use day to day?",
+    answer: "Google Search Console and GA4 as the source of truth, a site crawler (Screaming Frog / Sitebulb / similar) for technical passes, and optionally Ahrefs or Semrush for competitive/backlink research. Preview and staging checks before publish.",
+  },
+  {
+    question: "Which free tools are enough for a small site?",
+    answer: "Search Console, GA4, PageSpeed Insights / CrUX in GSC, browser DevTools, and a careful manual content audit. Paid suites help at scale but aren’t required to start.",
+  },
+  {
+    question: "How do you run a monthly SEO process?",
+    answer: "Review GSC/GA4 trends, ship a prioritized backlog (technical + content + CTR), check index coverage, refresh decaying winners, and share a short report of actions + outcomes.",
+  },
+  {
+    question: "How do you work with developers?",
+    answer: "Translate SEO into tickets with URL examples, expected HTML/HTTP behavior, acceptance checks (GSC URL Inspection, crawl diff), and business impact — not vague “make it SEO friendly” requests.",
+  },
+  {
+    question: "How do you work with content writers?",
+    answer: "Provide briefs: primary query, intent, outline, internal links, proof needed, and success metrics. Review drafts for intent match and uniqueness before publish.",
+  },
+  {
+    question: "What does a good SEO ticket look like?",
+    answer: "Problem, evidence (screenshot/GSC/crawl row), proposed fix, pages affected, priority, and how we’ll verify. Example: “Category template missing self-referencing canonical — 120 URLs.”",
+  },
+  {
+    question: "How do you avoid tool-chasing?",
+    answer: "Start from a business question or anomaly, then pick the tool. Dashboards without decisions are noise.",
+  },
+  {
+    question: "Excel/Sheets — still relevant?",
+    answer: "Yes for keyword→URL maps, redirect sheets, content inventories, and prioritization scores. Many SEO workflows are spreadsheet-native.",
+  },
+  {
+    question: "How do you handle conflicting tool data?",
+    answer: "Trust first-party GSC/GA4 trends first, treat third-party ranks as directional, and validate with URL Inspection or a fresh crawl when numbers disagree.",
+  },
+  {
+    question: "What’s your 90-day SEO plan template?",
+    answer: "Days 1–30: access, crawl, fix P0 blockers, quick CTR wins. Days 31–60: content/clusters and template fixes. Days 61–90: authority/PR bets, measurement readout, next-quarter roadmap.",
+  }
+  ]}
+/>
+
+Next: **[Scenario & Case Questions](./scenarios)**
