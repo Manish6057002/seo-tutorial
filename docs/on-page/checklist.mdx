@@ -4,6 +4,8 @@ title: On-Page Checklist
 description: A practical on-page SEO checklist you can run on every important URL.
 ---
 
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
 # On-Page SEO Checklist
 
 Use this before publishing or when auditing a page.
@@ -38,6 +40,21 @@ If the page type does not match the query intent, skip the rest of the checklist
 :::tip[Recheck CTR in 2–4 weeks]
 After indexing, watch Search Console CTR. Weak titles are easier to fix than rewriting the whole article.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Do I need every checkbox at 100%?",
+    answer: "Prioritize intent match, unique title/H1, and complete answers. Polish media and extras after the core is solid.",
+  },
+  {
+    question: "When should I re-run this checklist?",
+    answer: "Before publish, after major redesigns, and when a page loses CTR or rankings unexpectedly.",
+  }
+  ]}
+/>
 
 ## Scorecard (quick audit)
 

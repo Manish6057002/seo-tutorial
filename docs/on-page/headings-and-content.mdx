@@ -5,6 +5,7 @@ description: Structure pages with clear headings and content that satisfies sear
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Headings & Content Structure
 
@@ -91,3 +92,26 @@ Length is not a ranking factor by itself. Cover the topic fully:
 ## Freshness
 
 Update stats, screenshots, and “last reviewed” dates when facts change. For time-sensitive topics, put the year in the title when it helps CTR.
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "How many H2s should a page have?",
+    answer: "As many as the outline needs — usually enough to answer sub-questions without stuffing fake headings.",
+  },
+  {
+    question: "Is longer content always better?",
+    answer: "No. Cover the query completely. Extra fluff can hurt engagement.",
+  },
+  {
+    question: "Should I repeat the keyword in every heading?",
+    answer: "No. Use natural, descriptive headings. Force-fitting keywords looks spammy.",
+  },
+  {
+    question: "What is content cannibalization?",
+    answer: "Multiple URLs competing for the same primary query. Consolidate or differentiate intent.",
+  }
+  ]}
+/>

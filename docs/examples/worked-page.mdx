@@ -5,6 +5,7 @@ description: Before/after on-page SEO rewrite for a sample blog post.
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Worked Page Example
 
@@ -75,3 +76,22 @@ examples, and copy a checklist you can use on every page.
 ```
 
 Try recreating this in the [SEO Preview Lab](/seo-preview).
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Should I change the URL in a rewrite?",
+    answer: "Only if the slug is unclear — and then add a 301 from the old URL.",
+  },
+  {
+    question: "Is one H1 enough after rewriting?",
+    answer: "Yes. Keep a single clear H1 that matches the primary topic.",
+  },
+  {
+    question: "How do I know the rewrite worked?",
+    answer: "Watch Search Console impressions, CTR, and average position for the target query over the next few weeks.",
+  }
+  ]}
+/>

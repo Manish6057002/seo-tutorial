@@ -6,6 +6,7 @@ description: What on-page SEO is, how it works, and the levers that move ranking
 
 import ToolsCallout from '@site/src/components/ToolsCallout';
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # On-Page SEO Overview
 
@@ -71,6 +72,25 @@ Each important page should own one clear primary keyword/intent. Competing pages
 Common stack: **Google Search Console**, **GA4**, keyword tools (**Ahrefs / Semrush / Keyword Planner**), content helpers (**Surfer, Clearscope, Yoast/Rank Math**), and crawlers (**Screaming Frog / Sitebulb**).
 
 <ToolsCallout variant="on-page" />
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "What should I optimize first on a page?",
+    answer: "Match search intent, then fix the title/H1, then deepen content and internal links.",
+  },
+  {
+    question: "Is keyword density still important?",
+    answer: "No fixed density wins. Use the primary term naturally in the title, H1, and early copy — then write clearly for humans.",
+  },
+  {
+    question: "Can on-page SEO alone beat strong competitors?",
+    answer: "Sometimes for low-competition queries. For competitive terms you usually also need technical health and authority.",
+  }
+  ]}
+/>
 
 ## Next steps in this section
 

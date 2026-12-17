@@ -4,6 +4,8 @@ title: Full SEO Audit Flow
 description: End-to-end SEO audit process combining on-page, off-page, and technical checks.
 ---
 
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
 # Full SEO Audit Flow
 
 Use this when auditing a site from scratch.
@@ -59,6 +61,25 @@ Pick top templates (home, category, product/article):
 | P0 | Money pages noindexed | Technical | High | Low |
 | P1 | Thin category copy | On-page | High | Medium |
 | P2 | Missing digital PR asset | Off-page | Medium | High |
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "How long should an SEO audit take?",
+    answer: "A focused audit can take days, not months. Spend more time on the roadmap and implementation than on screenshots.",
+  },
+  {
+    question: "What is a P0 issue?",
+    answer: "Anything that blocks crawl/index or conversions on money pages — fix immediately.",
+  },
+  {
+    question: "Should every audit include link building?",
+    answer: "Review the link profile, but only plan outreach after technical and on-page blockers are clear.",
+  }
+  ]}
+/>
 
 ## Related checklists
 

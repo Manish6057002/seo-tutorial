@@ -5,6 +5,7 @@ description: Types of backlinks, how to evaluate them, and how to earn them ethi
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Backlinks Explained
 
@@ -93,3 +94,22 @@ Result: News sites cite your study and link to the full report
 :::tip[Monitor toxic links]
 In Google Search Console, review links periodically. Use the Disavow tool only for clear spam you cannot remove, and with caution.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Do nofollow links help SEO?",
+    answer: "They usually pass little or no ranking value, but can still drive traffic and brand awareness.",
+  },
+  {
+    question: "Should I disavow every strange link?",
+    answer: "No. Disavow is a last resort for clear spam patterns you cannot remove. Most sites never need it.",
+  },
+  {
+    question: "What is a good anchor text mix?",
+    answer: "Mostly branded, naked URL, and natural phrases — with exact-match used sparingly.",
+  }
+  ]}
+/>

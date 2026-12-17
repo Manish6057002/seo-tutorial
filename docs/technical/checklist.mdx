@@ -4,11 +4,28 @@ title: Technical Checklist
 description: A 25-point technical SEO audit checklist for crawl, index, speed, and schema.
 ---
 
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
 # Technical SEO Checklist (25 points)
 
 :::tip[Fix red items first]
 Work top to bottom: crawl/index blockers, then duplicates, then speed, then schema. Polish does not unlock blocked pages.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "How often should I run a technical audit?",
+    answer: "Quarterly for most sites; after migrations or major template changes run it immediately.",
+  },
+  {
+    question: "What tool replaces this checklist?",
+    answer: "None fully. Crawlers find issues; this list decides what to fix first.",
+  }
+  ]}
+/>
 
 ## Crawl & discovery
 

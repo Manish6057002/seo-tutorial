@@ -4,6 +4,8 @@ title: Structured Data
 description: Add Schema.org JSON-LD for rich results — Article, FAQ, HowTo, Organization, and more.
 ---
 
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
 # Structured Data (Schema)
 
 Structured data helps search engines understand entities and can unlock **rich results** (FAQ, stars, sitelinks search box eligibility, etc.—subject to Google guidelines).
@@ -109,3 +111,22 @@ Only mark up content that is visible on the page. Hidden or fake FAQ/HowTo schem
 :::danger[Spammy structured data]
 Marking up content that users cannot see, or faking reviews/FAQs, can lead to manual actions. Keep schema honest.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Does schema guarantee rich results?",
+    answer: "No. It makes pages *eligible*. Google decides whether to show enhancements.",
+  },
+  {
+    question: "JSON-LD or microdata?",
+    answer: "Prefer **JSON-LD** in the page head or body — easier to maintain and recommended by Google in most cases.",
+  },
+  {
+    question: "Should every page have FAQ schema?",
+    answer: "Only if a real FAQ section is visible on the page. Fake FAQ markup is a policy risk.",
+  }
+  ]}
+/>

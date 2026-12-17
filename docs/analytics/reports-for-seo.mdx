@@ -5,6 +5,7 @@ description: The GA4 reports that matter for SEO — organic traffic, landing pa
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # GA4 Reports for SEO
 
@@ -95,6 +96,25 @@ They measure different things (consent, bots, multi-tab behavior, attribution ru
 | [Google Search Console](https://search.google.com/search-console) | Visibility before the click |
 | [Google Analytics 4](https://analytics.google.com/) | Behavior and conversions after the click |
 | [PageSpeed Insights](https://pagespeed.web.dev/) | Experience issues that hurt engagement |
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Which GA4 report matters most for SEO?",
+    answer: "Landing page filtered to Organic Search — it shows where SEO traffic arrives and whether it converts.",
+  },
+  {
+    question: "Why is the Search Console collection missing?",
+    answer: "Link GSC to GA4, then **publish** the Search Console collection from Reports → Library.",
+  },
+  {
+    question: "How often should I check SEO analytics?",
+    answer: "Weekly is enough for most teams: organic traffic, landing pages, key events, and weak-CTR queries.",
+  }
+  ]}
+/>
 
 ## Practice
 

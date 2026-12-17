@@ -4,6 +4,8 @@ title: HTML SEO Templates
 description: Copy-paste HTML templates for title, meta, canonical, Open Graph, and JSON-LD.
 ---
 
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
 # HTML SEO Templates
 
 :::tip[Keep title and OG in sync]
@@ -71,3 +73,22 @@ Disallow: /admin/
 Disallow: /api/private/
 Sitemap: https://example.com/sitemap.xml
 ```
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Can I copy these templates as-is?",
+    answer: "Replace placeholders (keyword, URL, image, brand). Never ship example.com URLs to production.",
+  },
+  {
+    question: "Do I need both Open Graph and Twitter tags?",
+    answer: "Many platforms fall back to OG tags, but explicit Twitter tags give more control for X previews.",
+  },
+  {
+    question: "Where does JSON-LD go?",
+    answer: "In the HTML `<head>` or near the end of `<body>` — both work when the markup matches visible content.",
+  }
+  ]}
+/>

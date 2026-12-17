@@ -5,6 +5,7 @@ description: Technical SEO foundations — crawl, index, render, speed, and stru
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Technical SEO Overview
 
@@ -68,6 +69,25 @@ If any early step fails, rankings never get a chance.
 :::tip[Blockers before polish]
 Do not spend a week on schema if money pages are `noindex` or blocked in `robots.txt`. Unblock discovery first.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Is technical SEO only for large sites?",
+    answer: "No. Small sites still break from accidental `noindex`, bad redirects, or slow pages.",
+  },
+  {
+    question: "Can great content overcome technical issues?",
+    answer: "Not if crawlers cannot fetch or index the URL. Fix blockers first.",
+  },
+  {
+    question: "Where do I see technical issues?",
+    answer: "Start with Google Search Console (indexing, CWV, enhancements) plus a site crawl tool.",
+  }
+  ]}
+/>
 
 ## Next in this section
 

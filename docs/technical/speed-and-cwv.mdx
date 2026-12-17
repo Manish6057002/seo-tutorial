@@ -5,6 +5,7 @@ description: Improve LCP, INP, and CLS with practical performance tactics.
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Site Speed & Core Web Vitals
 
@@ -76,3 +77,22 @@ Find what paints largest (often the hero image or H1 block). Optimize that asset
 :::tip[Lab vs field]
 Lab scores help debugging. Rankings lean on **real-user (field)** experience. Fix what users actually feel on mid-tier mobiles.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Will a perfect Lighthouse score guarantee rankings?",
+    answer: "No. Speed supports experience; relevance and usefulness still decide most rankings.",
+  },
+  {
+    question: "What usually hurts LCP the most?",
+    answer: "Slow servers, oversized hero images, and render-blocking resources.",
+  },
+  {
+    question: "How do I fix CLS quickly?",
+    answer: "Set image/video dimensions, reserve ad space, and avoid inserting content above existing layout after load.",
+  }
+  ]}
+/>

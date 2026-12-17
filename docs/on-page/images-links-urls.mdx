@@ -4,6 +4,8 @@ title: Images, Links & URLs
 description: Optimize media, internal linking, and URL structure for on-page SEO.
 ---
 
+import FaqAccordion from '@site/src/components/FaqAccordion';
+
 # Images, Links & URLs
 
 ## Image SEO
@@ -73,3 +75,26 @@ Weak:  https://example.com/index.php?cat=3&post=991&ref=home
 ## External outbound links
 
 Linking to high-quality sources can help users and support trust. Use `rel="nofollow"` / `sponsored` / `ugc` when links are ads, affiliates, or user-generated.
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Is alt text a ranking factor?",
+    answer: "It helps image understanding and accessibility. Write for humans first; do not stuff keywords.",
+  },
+  {
+    question: "How many internal links should a page have?",
+    answer: "Enough to guide readers to related hubs and next steps — typically a handful of meaningful links, not dozens of forced anchors.",
+  },
+  {
+    question: "Should I change old URLs for keywords?",
+    answer: "Only with a plan. Changing slugs without 301 redirects can lose equity and break shares.",
+  },
+  {
+    question: "Do outbound links hurt SEO?",
+    answer: "Quality citations can help users and trust. Mark paid/affiliate links appropriately (`sponsored` / `nofollow`).",
+  }
+  ]}
+/>

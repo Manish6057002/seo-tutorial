@@ -5,6 +5,7 @@ description: Write title tags and meta descriptions that rank and get clicks.
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Titles & Meta Descriptions
 
@@ -115,3 +116,26 @@ Social shares need their own title, description, and image. Those tags control h
 | `og:image` / `twitter:image` | Large preview image |
 | `og:url` | Canonical URL / domain shown |
 | `twitter:card` | Card style (`summary_large_image` is common) |
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Are meta descriptions a ranking factor?",
+    answer: "They are not a strong direct ranking factor, but they heavily influence CTR. Google may rewrite them anyway.",
+  },
+  {
+    question: "Should every page have a unique title?",
+    answer: "Yes. Duplicate titles confuse users and make Search Console harder to interpret.",
+  },
+  {
+    question: "Title vs H1 — must they match exactly?",
+    answer: "They should align on the main topic, but they do not need identical wording.",
+  },
+  {
+    question: "Do I need Open Graph tags for SEO?",
+    answer: "OG/Twitter tags mainly control social previews. They still matter for shares and branded CTR outside Google.",
+  }
+  ]}
+/>

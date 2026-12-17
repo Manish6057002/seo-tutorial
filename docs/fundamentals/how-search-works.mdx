@@ -5,6 +5,7 @@ description: Crawl, index, rank — Google systems, helpful content, E-E-A-T, an
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # How Search Engines Work
 
@@ -121,4 +122,25 @@ SEO strategy should define **which surfaces matter** for your business — not o
 4. Does it have enough **authority** for the competition level?  
 5. Is the **snippet** earning clicks (title/meta CTR)?  
 
-Next, dive into **[On-Page SEO](/on-page/overview)** — the fastest place most sites can improve relevance.
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Why is my page not showing in Google?",
+    answer: "Check crawl and index first (Search Console URL Inspection). Ranking work only matters after the page is eligible.",
+  },
+  {
+    question: "What is E-E-A-T?",
+    answer: "Experience, Expertise, Authoritativeness, and Trust. Trust is central — especially for money, health, and legal topics.",
+  },
+  {
+    question: "Are Core Web Vitals a ranking factor?",
+    answer: "They are part of page experience signals. Relevance still comes first; CWV helps when competitors are similarly relevant.",
+  },
+  {
+    question: "Do backlinks matter more than content?",
+    answer: "Neither replaces the other. Weak content rarely ranks from links alone; strong content on competitive terms usually needs authority too.\n\nNext, dive into **[On-Page SEO](/on-page/overview)** — the fastest place most sites can improve relevance.",
+  }
+  ]}
+/>

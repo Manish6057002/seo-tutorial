@@ -5,6 +5,7 @@ description: Easy Google Analytics 4 setup for SEO — property, Measurement ID,
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # GA4 Basics (easy start)
 
@@ -100,6 +101,25 @@ Then GA4 can show organic query / traffic reports next to engagement. ([Google �
 | **Event** | Something that happened (page view, click, purchase) |
 | **Key event** | An event you care about as a conversion |
 | **Organic Search** | Visits from unpaid search results |
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Where do I find my Measurement ID?",
+    answer: "Admin → Data streams → your web stream. It looks like `G-XXXXXXXX`.",
+  },
+  {
+    question: "Can I install gtag and GTM together?",
+    answer: "Avoid double-counting. Pick one primary method for the GA4 config tag.",
+  },
+  {
+    question: "How do I know tracking works?",
+    answer: "Open Realtime (or DebugView), load your site, and confirm you appear as an active user.",
+  }
+  ]}
+/>
 
 ## Next
 

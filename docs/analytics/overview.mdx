@@ -5,6 +5,7 @@ description: Why SEO needs analytics — Search Console before the click, GA4 af
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Analytics for SEO
 
@@ -64,3 +65,22 @@ Without the GSC link, GA4 will not show query reports. Publish the Search Consol
 :::info[Already know on-page / technical SEO?]
 Start here after you can ship page improvements — analytics proves whether those changes worked.
 :::
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Is Search Console enough without GA4?",
+    answer: "GSC is enough for queries/CTR/indexing. GA4 is needed to prove on-site engagement and conversions.",
+  },
+  {
+    question: "Why don’t GSC clicks match GA4 sessions?",
+    answer: "Different definitions and counting rules. Compare trends, not exact totals.",
+  },
+  {
+    question: "What is a key event?",
+    answer: "A conversion-style action you mark as important in GA4 — lead submit, signup, purchase, and similar.",
+  }
+  ]}
+/>

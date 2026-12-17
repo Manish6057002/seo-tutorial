@@ -5,6 +5,7 @@ description: Control crawl paths with robots.txt, sitemaps, canonicals, and stat
 ---
 
 import VisualFigure from '@site/src/components/VisualFigure';
+import FaqAccordion from '@site/src/components/FaqAccordion';
 
 # Crawling & Indexing
 
@@ -105,3 +106,26 @@ Use canonicals for:
 - Paginate or prune thin archive pages
 - Keep sitemaps fresh and split if huge
 - Fix redirect chains / loops
+
+## FAQ
+
+<FaqAccordion
+  items={[
+  {
+    question: "Does robots.txt prevent indexing?",
+    answer: "Not reliably. `Disallow` blocks crawling; a URL can still appear with limited info. Use `noindex` (while allowing crawl) to keep pages out of results.",
+  },
+  {
+    question: "Sitemap vs internal links — which matters more?",
+    answer: "Both help. Internal links are essential for discovery; sitemaps help crawlers find important URLs faster.",
+  },
+  {
+    question: "When should I use a canonical?",
+    answer: "When duplicates or near-duplicates exist (parameters, HTTP/HTTPS, similar print URLs). Point all versions to the preferred URL.",
+  },
+  {
+    question: "Is a 302 OK for a permanent move?",
+    answer: "Prefer **301** for permanent SEO moves so signals consolidate cleanly.",
+  }
+  ]}
+/>
