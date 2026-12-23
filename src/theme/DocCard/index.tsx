@@ -48,6 +48,7 @@ type IconComponent = ComponentType<SVGProps<SVGSVGElement>>;
 const DOC_ICONS: Record<string, IconComponent> = {
   // On-page
   'on-page/overview': HiOutlineDocumentText,
+  'on-page/basic-terms': HiOutlineLightBulb,
   'on-page/titles-and-meta': HiOutlineMagnifyingGlass,
   'on-page/headings-and-content': HiOutlineBookOpen,
   'on-page/images-links-urls': HiOutlinePhoto,
@@ -57,6 +58,7 @@ const DOC_ICONS: Record<string, IconComponent> = {
 
   // Off-page
   'off-page/overview': HiOutlineGlobeAlt,
+  'off-page/basic-terms': HiOutlineLightBulb,
   'off-page/backlinks': HiOutlineLink,
   'off-page/outreach-and-pr': HiOutlineMegaphone,
   'off-page/brand-and-local': HiOutlineMapPin,
