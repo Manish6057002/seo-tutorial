@@ -4,6 +4,8 @@ title: Off-Page SEO Tools
 description: Tools used for backlink research, outreach, digital PR, brand monitoring, and local/off-page authority work.
 ---
 
+import Tool from '@site/src/components/Tool';
+
 # Off-Page SEO Tools
 
 Off-page SEO tools help you **find link opportunities**, **analyze competitors’ backlinks**, **run outreach**, **monitor mentions**, and **manage local reputation**. No tool creates quality links by itself — they support research and execution.
@@ -20,67 +22,67 @@ Never mass-outreach every domain a tool lists. Filter for relevance and real edi
 
 | Goal | Free / low-cost start | Paid upgrade |
 | --- | --- | --- |
-| See who links to you | [Google Search Console → Links](https://search.google.com/search-console) | Ahrefs / Semrush / Moz Link Explorer |
-| Competitor backlink gaps | Manual + limited free tiers | Ahrefs Site Explorer, Semrush Backlink Analytics |
-| Journalist / PR outreach | Help a Reporter Out (HARO-style platforms), email | BuzzStream, Pitchbox, Hunter |
-| Find contact emails | Site contact pages | Hunter, Voila Norbert, Apollo |
-| Brand mention monitoring | Google Alerts | Brand24, Mention, Ahrefs Alerts |
-| Local reviews & listings | Google Business Profile | BrightLocal, Whitespark, Yext |
-| Toxic / spammy link review | GSC links export + manual review | Ahrefs/Semrush toxic scores + careful disavow |
+| See who links to you | <Tool id="search-console">[Google Search Console → Links](https://search.google.com/search-console)</Tool> | <Tool id="ahrefs">Ahrefs</Tool> / <Tool id="semrush">Semrush</Tool> / <Tool id="moz">Moz</Tool> Link Explorer |
+| Competitor backlink gaps | Manual + limited free tiers | <Tool id="ahrefs">Ahrefs</Tool> Site Explorer, <Tool id="semrush">Semrush</Tool> Backlink Analytics |
+| Journalist / PR outreach | <Tool id="haro">Help a Reporter Out</Tool> (HARO-style platforms), email | <Tool id="buzzstream">BuzzStream</Tool>, <Tool id="pitchbox">Pitchbox</Tool>, <Tool id="hunter">Hunter</Tool> |
+| Find contact emails | Site contact pages | <Tool id="hunter">Hunter</Tool>, <Tool id="voila-norbert">Voila Norbert</Tool>, <Tool id="apollo">Apollo</Tool> |
+| Brand mention monitoring | <Tool id="google-alerts">Google Alerts</Tool> | <Tool id="brand24">Brand24</Tool>, <Tool id="mention">Mention</Tool>, <Tool id="ahrefs">Ahrefs</Tool> Alerts |
+| Local reviews & listings | <Tool id="google-business-profile">Google Business Profile</Tool> | <Tool id="brightlocal">BrightLocal</Tool>, <Tool id="whitespark">Whitespark</Tool>, <Tool id="yext">Yext</Tool> |
+| Toxic / spammy link review | <Tool id="search-console">GSC</Tool> links export + manual review | <Tool id="ahrefs">Ahrefs</Tool>/<Tool id="semrush">Semrush</Tool> toxic scores + careful disavow |
 
 ## Essential free (or freemium) tools
 
 | Tool | Used for | Why it matters |
 | --- | --- | --- |
-| **Google Search Console (Links)** | Top linking sites & pages | Free view of links Google associates with your site |
-| **Google Alerts** | New web mentions of brand/name | Catch unlinked mentions to convert into links |
-| **Google Business Profile** | Local pack presence, posts, reviews | Core local off-page / reputation surface |
-| **Bing Webmaster Tools** | Extra link/indexing signals | Useful second search engine dataset |
-| **Hunter (free tier)** | Find public email patterns | Speeds personalized outreach |
-| **Archive.org / manual research** | Verify old pages & broken links | Supports broken-link building |
-| **Sheets / Notion CRM** | Track pitches, status, outcomes | Outreach fails without a pipeline |
+| **<Tool id="search-console">Google Search Console</Tool> (Links)** | Top linking sites & pages | Free view of links Google associates with your site |
+| **<Tool id="google-alerts">Google Alerts</Tool>** | New web mentions of brand/name | Catch unlinked mentions to convert into links |
+| **<Tool id="google-business-profile">Google Business Profile</Tool>** | Local pack presence, posts, reviews | Core local off-page / reputation surface |
+| **<Tool id="bing-webmaster">Bing Webmaster Tools</Tool>** | Extra link/indexing signals | Useful second search engine dataset |
+| **<Tool id="hunter">Hunter</Tool> (free tier)** | Find public email patterns | Speeds personalized outreach |
+| **<Tool id="wayback-machine">Archive.org</Tool> / manual research** | Verify old pages & broken links | Supports broken-link building |
+| **<Tool id="google-sheets">Sheets</Tool> / <Tool id="notion">Notion</Tool> CRM** | Track pitches, status, outcomes | Outreach fails without a pipeline |
 
 ## Paid platforms for backlinks & competitive research
 
 | Tool | Best off-page use | Notes |
 | --- | --- | --- |
-| **Ahrefs** | Backlink index, Link Intersect, Content Explorer, referring domains | Often preferred for link research depth ([Yoast tooling overview](https://yoast.com/10-free-and-paid-seo-reporting-tools-for-2025/)) |
-| **Semrush** | Backlink Analytics, Link Building Tool, brand monitoring extras | Strong if you already use Semrush for on-page |
-| **Moz Pro** | Link Explorer, spam score style metrics | Solid alternative for link metrics |
-| **Majestic** | Trust Flow / Citation Flow style analysis | Specialist backlink graph tooling |
-| **BuzzSumo** | Find shareable content & outreach targets | Useful for digital PR angles |
+| **<Tool id="ahrefs">Ahrefs</Tool>** | Backlink index, Link Intersect, Content Explorer, referring domains | Often preferred for link research depth ([Yoast tooling overview](https://yoast.com/10-free-and-paid-seo-reporting-tools-for-2025/)) |
+| **<Tool id="semrush">Semrush</Tool>** | Backlink Analytics, Link Building Tool, brand monitoring extras | Strong if you already use <Tool id="semrush">Semrush</Tool> for on-page |
+| **<Tool id="moz">Moz Pro</Tool>** | Link Explorer, spam score style metrics | Solid alternative for link metrics |
+| **<Tool id="majestic">Majestic</Tool>** | Trust Flow / Citation Flow style analysis | Specialist backlink graph tooling |
+| **<Tool id="buzzsumo">BuzzSumo</Tool>** | Find shareable content & outreach targets | Useful for digital PR angles |
 
 ## Outreach, PR & relationship tools
 
 | Tool | Used for |
 | --- | --- |
-| **BuzzStream / Pitchbox** | Outreach sequences, follow-ups, CRM for link building |
-| **Hunter / Apollo** | Email discovery & verification |
-| **Help a Reporter (and similar)** | Respond to journalist requests for expert quotes |
-| **Featured / SourceScrub-style databases** | PR prospecting (varies by region/budget) |
-| **Gmail + templates + tracking sheet** | Perfectly valid stack for small teams |
+| **<Tool id="buzzstream">BuzzStream</Tool> / <Tool id="pitchbox">Pitchbox</Tool>** | Outreach sequences, follow-ups, CRM for link building |
+| **<Tool id="hunter">Hunter</Tool> / <Tool id="apollo">Apollo</Tool>** | Email discovery & verification |
+| **<Tool id="haro">Help a Reporter</Tool> (and similar)** | Respond to journalist requests for expert quotes |
+| **<Tool id="featured">Featured</Tool> / <Tool id="sourcescrub">SourceScrub</Tool>-style databases** | PR prospecting (varies by region/budget) |
+| **<Tool id="gmail">Gmail</Tool> + templates + tracking sheet** | Perfectly valid stack for small teams |
 
 ## Brand, reviews & local off-page tools
 
 | Tool | Used for |
 | --- | --- |
-| **Google Business Profile** | Reviews, Q&A, local visibility |
-| **BrightLocal / Whitespark** | Citations, local rank tracking, review monitoring |
-| **Yelp / industry directories** | Category-specific reputation (quality over quantity) |
-| **Brand24 / Mention** | Real-time brand mention monitoring |
-| **LinkedIn** | Relationship outreach for digital PR (not a “link tool,” but high leverage) |
+| **<Tool id="google-business-profile">Google Business Profile</Tool>** | Reviews, Q&A, local visibility |
+| **<Tool id="brightlocal">BrightLocal</Tool> / <Tool id="whitespark">Whitespark</Tool>** | Citations, local rank tracking, review monitoring |
+| **<Tool id="yelp">Yelp</Tool> / industry directories** | Category-specific reputation (quality over quantity) |
+| **<Tool id="brand24">Brand24</Tool> / <Tool id="mention">Mention</Tool>** | Real-time brand mention monitoring |
+| **<Tool id="linkedin">LinkedIn</Tool>** | Relationship outreach for digital PR (not a “link tool,” but high leverage) |
 
 ## Tool → task map
 
 | Off-page task | Tools to use |
 | --- | --- |
-| Audit your current backlinks | GSC Links + Ahrefs/Semrush referring domains |
-| Find competitor link sources | Ahrefs Link Intersect / Semrush Backlink Gap |
-| Discover linkable topics | Ahrefs Content Explorer, BuzzSumo |
-| Broken link building | Screaming Frog (their site) + Ahrefs + outreach email |
-| Pitch journalists | HARO-style platforms + Hunter + CRM |
-| Convert unlinked mentions | Google Alerts / Brand24 → polite email ask |
-| Review management | Google Business Profile + BrightLocal |
+| Audit your current backlinks | <Tool id="search-console">GSC</Tool> Links + <Tool id="ahrefs">Ahrefs</Tool>/<Tool id="semrush">Semrush</Tool> referring domains |
+| Find competitor link sources | <Tool id="ahrefs">Ahrefs</Tool> Link Intersect / <Tool id="semrush">Semrush</Tool> Backlink Gap |
+| Discover linkable topics | <Tool id="ahrefs">Ahrefs</Tool> Content Explorer, <Tool id="buzzsumo">BuzzSumo</Tool> |
+| Broken link building | <Tool id="screaming-frog">Screaming Frog</Tool> (their site) + <Tool id="ahrefs">Ahrefs</Tool> + outreach email |
+| Pitch journalists | <Tool id="haro">HARO-style platforms</Tool> + <Tool id="hunter">Hunter</Tool> + CRM |
+| Convert unlinked mentions | <Tool id="google-alerts">Google Alerts</Tool> / <Tool id="brand24">Brand24</Tool> → polite email ask |
+| Review management | <Tool id="google-business-profile">Google Business Profile</Tool> + <Tool id="brightlocal">BrightLocal</Tool> |
 | Risk review before disavow | Manual review first; suite “toxic” flags as hints only |
 
 ## Example monthly off-page workflow
@@ -98,10 +100,10 @@ Never mass-outreach every domain a tool lists. Filter for relevance and real edi
 
 | Situation | Use |
 | --- | --- |
-| Just starting | GSC Links + Google Alerts + spreadsheet CRM |
-| Active link building | Ahrefs **or** Semrush + Hunter + BuzzStream/Pitchbox |
-| Local business focus | Google Business Profile + BrightLocal/Whitespark |
-| Digital PR heavy | Content Explorer/BuzzSumo + journalist databases |
+| Just starting | <Tool id="search-console">GSC</Tool> Links + <Tool id="google-alerts">Google Alerts</Tool> + spreadsheet CRM |
+| Active link building | <Tool id="ahrefs">Ahrefs</Tool> **or** <Tool id="semrush">Semrush</Tool> + <Tool id="hunter">Hunter</Tool> + <Tool id="buzzstream">BuzzStream</Tool>/<Tool id="pitchbox">Pitchbox</Tool> |
+| Local business focus | <Tool id="google-business-profile">Google Business Profile</Tool> + <Tool id="brightlocal">BrightLocal</Tool>/<Tool id="whitespark">Whitespark</Tool> |
+| Digital PR heavy | Content Explorer/<Tool id="buzzsumo">BuzzSumo</Tool> + journalist databases |
 
 :::warning[About “automatic link building” tools]
 Avoid services that promise hundreds of links overnight (PBNs, spam directories, comment blasts). They create risk. Prefer editorial links from relevant sites.
